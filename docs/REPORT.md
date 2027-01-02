@@ -200,7 +200,7 @@ Appendix D shows one unseen evaluation task before and after training.
 
 ## 11. Deep dive: one training task
 
-Task `train-staff-rest-out1-4383c48a`, from the training environment `train-staff-rest-out1` (staff rosters; after a night shift nobody works the next day unless it is another night; one person out for one day). Ripple 1, table version, in `data/train.jsonl`. The attempts below are the group of 8 that GRPO trained on at **training step 3**, when the model was still close to untrained (`runs/paid/main/rollouts.jsonl`): 5 were right and 3 escalated although a repair exists. The full Harbor folder is in the task zip (appendix A) under `ripple-repair-tasks/train/train-staff-rest-out1/`.
+Task `train-staff-rest-out1-4383c48a`, from the training environment `train-staff-rest-out1` (staff rosters; after a night shift nobody works the next day unless it is another night; one person out for one day). Ripple 1, table version, in `data/train.jsonl`. The attempts below are the group of 8 that GRPO trained on at **training step 3**, when the model was still close to untrained (from `runs/paid/main/rollouts.jsonl`; the 8 attempts are published as `runs/paid/main/deepdive_step3_group.jsonl`): 5 were right and 3 escalated although a repair exists. The full Harbor folder is in the task zip (appendix A) under `ripple-repair-tasks/train/train-staff-rest-out1/`.
 
 ### Task description
 
@@ -231,7 +231,7 @@ In training, each attempt's advantage is its reward minus the group mean. This g
 
 ### Data and tools in the environment
 
-The four lookup tools return the facts below, verbatim. Each one is needed: any of them can rule a person out, and the prompt tells the model to call all four.
+The four lookup tools return the facts below (condensed here: the calendar's rows are grouped by person; appendix E has the exact output). Each one is needed: any of them can rule a person out, and the prompt tells the model to call all four.
 
 | Tool | Returns | Why it is there |
 |---|---|---|
@@ -261,7 +261,7 @@ calendar:    Gia | Tuesday, Wednesday, Thursday | day off
 
 ### Golden trajectory (reward 1.0, 3,966 output tokens)
 
-Checked step by step against the lookup outputs above and the solver's answer.
+Every message of this attempt is reproduced verbatim in appendix E (and `docs/deepdive_traces.md`). Each step below was checked against that text, the lookup outputs and the solver's answer.
 
 | # | Step | Content |
 |---|---|---|
@@ -280,7 +280,7 @@ What made it work: it treated the sick person as available on the other days, an
 
 ### Failure trajectory and analysis (reward 0, 912 output tokens)
 
-The shortest of the three escalations in the same group.
+The shortest of the three escalations in the same group; verbatim in appendix E.
 
 | # | Step | Content | Error |
 |---|---|---|---|
@@ -344,7 +344,7 @@ All spending was Tinker tokens, paid from the pilot's grant card ($225 of Tinker
 
 Training in all cost $158.58 against one $200 cap shared by `test10` and `main`. One final-evaluation attempt cost about $0.002 untrained and $0.004 trained, because trained answers are longer. Local work (task generation, the solver, tests, the 4-bit trial on a home GPU, Docker checks) cost nothing. Checkpoint storage on Tinker is not billed by token and is not included.
 
-Caps were raised on Dec 28 with Surya's OK after answers grew longer during training. Estimates use the token counts of the Dec 27 local trial at 8,192 tokens per turn (5,238 in, 3,114 out per attempt) and December prices without caching. At 4,096 tokens the total would have been about $67; see section 5 of the logbook for why the larger limit was chosen.
+Caps were raised on Dec 28 with Surya's OK after answers grew longer during training. Estimates use the token counts of the Dec 27 local trial at 8,192 tokens per turn (5,238 in, 3,114 out per attempt) and December prices without caching. At 4,096 tokens the total would have been about $67; see the Dec 27 logbook entry ("Token limit trial") for why the larger limit was chosen.
 
 ## 15. Resources referenced
 
@@ -389,7 +389,7 @@ Besides the pilot's own materials:
 
 | Item | Link |
 |---|---|
-| Post-trained model (LoRA adapter, step 50; PEFT format, base `Qwen/Qwen3.5-4B`) | https://github.com/suryacks/ripple-repair/releases/download/v1.0/ripple-repair-step50-lora.tar (292 MB, SHA-256 `1878d44c4802db25aa73991aa4b59a835c369767f7edfdd951624bd5c0dbe03d`); release page https://github.com/suryacks/ripple-repair/releases/tag/v1.0; on Tinker as `tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/sampler_weights/step050` |
+| Post-trained model (LoRA adapter, step 50; PEFT format, base `Qwen/Qwen3.5-4B`) | https://github.com/suryacks/ripple-repair/releases/download/v1.0/ripple-repair-step50-lora.tar (292 MB, SHA-256 `41d91ce763b505976540a0d02b6da25c4580b4a9e83d5c04ad6a35b1dbd7b48b`); release page https://github.com/suryacks/ripple-repair/releases/tag/v1.0; on Tinker as `tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/sampler_weights/step050` |
 | All tasks, training and evaluation (Harbor format, 800 tasks) | https://github.com/suryacks/ripple-repair/releases/download/v1.0/ripple-repair-tasks.zip (15.5 MB, SHA-256 `ac74cb492e3dfdd0e2a221cded933c7dbe0d28572eef5c9d18be6e0d43bec7fa`) |
 | Code (public GitHub repository, at the submitted version) | https://github.com/suryacks/ripple-repair/tree/v1.0 |
 | Logbook | `submission/LOGBOOK.pdf` in the repository, also submitted separately |
@@ -421,3 +421,583 @@ Nobody can simply take Week 1 frozen (two orders in one week, or a limit). The m
 - **Trained, 1 wrong.** It confused itself over whether a supplier can take two orders in one week, then escalated by asking to waive Nutmeg's flood, which can never be waived. This is the main remaining failure.
 
 The trained model's reasoning still has stray words ("Heya", "Felicitous") and re-checks rules it already settled. More annotated attempts: `docs/examples.md`.
+
+### E. Deep-dive traces, verbatim
+
+Task `train-staff-rest-out1-4383c48a`, the group of 8 attempts GRPO trained on at step 3 of the main run (rewards [0.0, 0.0, 0.0, 1.0, 1.0, 1.0, 1.0, 1.0], group mean 0.625). Report section 11 annotates the two attempts below step by step. Thinking was disabled, so each attempt's reasoning is in its assistant messages. Generated by `scripts/deepdive_traces.py` from `runs/paid/main/deepdive_step3_group.jsonl` (all 8 attempts).
+
+Group, in log order:
+
+| # | Reward | Result | Output tokens |
+|---|---|---|---|
+| 1 | 0.0 | escalated although a repair exists | 2981 |
+| 2 | 1.0 | minimum repair | 4023 |
+| 3 | 1.0 | minimum repair | 5739 |
+| 4 | 1.0 | minimum repair | 5148 |
+| 5 | 0.0 | escalated although a repair exists | 912 |
+| 6 | 0.0 | escalated although a repair exists | 2783 |
+| 7 | 1.0 | minimum repair | 3966 |
+| 8 | 1.0 | minimum repair | 5997 |
+
+#### Golden trajectory
+
+Reward 1.0 (minimum repair); 3966 output tokens; 2 turns.
+
+**1. system**
+
+```
+You repair weekly shift rosters when something goes wrong.
+
+Every shift must be covered by exactly one person. No person takes two shifts on the same day. All rules found through the lookup tools must hold for the whole roster, except a rule that has an approved exception. If notes disagree, the later note wins. The roster has not started, so any shift on any day can be changed. It followed every rule until something went wrong, so the only broken shifts are the ones the affected person can no longer take. The roster stands alone: the last day is not followed by the first.
+
+First call all four lookup tools (people, rules, commitments, calendar), because any of them can rule a person out. Then submit exactly once:
+- submit_repair: a list of changes that makes the roster valid again using as few changes as possible. One change puts a different person on one shift. If no free person can cover a shift, look for a chain: move one there and have another person take over the shift it leaves.
+- submit_escalation: only if no set of changes can work. Name the single day off, shift cap or commitment that, if the manager waived it, would make a repair possible. What went wrong, night certification and the general rules at the top of the rules lookup can never be waived.
+
+Keep your reasoning short. Do not restate the roster or recheck shifts that are not changing. For each broken shift, check each other person once: not used that day, available, under the limit, night certification for a night shift, and the general rules for the day before and after. If nothing fits, look for a chain. Then submit.
+
+You have at most 6 turns, and you can call several tools in one turn. The submission is final.
+```
+
+**2. user**
+
+```
+This week's roster:
+
+day | day shift | night shift
+Monday | Gia | Ana
+Tuesday | Hugo | Dev
+Wednesday | Finn | Dev
+Thursday | Finn | Ana
+
+Dev is sick on Wednesday and cannot work then. Repair the roster.
+```
+
+**3. assistant**
+
+Tool calls:
+```
+people({})
+rules({})
+commitments({})
+calendar({})
+```
+
+**4. tool result: people**
+
+```
+person | can take night shifts | shifts now
+Dev | yes | Tuesday night, Wednesday night
+Gia | no | Monday day
+Ana | yes | Monday night, Thursday night
+Finn | no | Wednesday day, Thursday day
+Hugo | no | Tuesday day
+```
+
+**5. tool result: rules**
+
+```
+After a night shift, no person may work on the next day unless it is another night shift.
+
+person | max shifts this week | status
+Dev | 2 | in force
+Gia | 2 | in force
+Ana | 2 | in force
+Finn | 2 | in force
+Hugo | 1 | in force
+
+Approved exception: Ana's day off on Wednesday does not apply this week.
+```
+
+**6. tool result: commitments**
+
+```
+person | commitment: must take | status
+Hugo | Tuesday day | in force
+```
+
+**7. tool result: calendar**
+
+```
+person | day | reason | status
+Gia | Tuesday | day off | in force
+Gia | Wednesday | day off | in force
+Gia | Thursday | day off | in force
+Ana | Wednesday | day off | waived
+Hugo | Monday | day off | in force
+Dev | Wednesday | sick | in force
+```
+
+**8. assistant**
+
+```
+Based on the tool outputs:
+
+**Current Roster:**
+- Monday day: Gia
+- Monday night: Ana
+- Tuesday day: Hugo
+- Tuesday night: Dev
+- Wednesday day: Finn
+- Wednesday night: Dev (broken - Dev is sick on Wednesday)
+- Thursday day: Finn
+- Thursday night: Ana
+
+**Constraints:**
+- Dev cannot work Wednesday night (sick)
+- Finn cannot take night shifts (Finn | no)
+- Gia cannot take night shifts (Gia | no)
+- Ana can take night shifts
+- Hugo can take shifts but has commitment to Tuesday day
+- After a night shift, no person may work the next day unless it's another night shift
+
+**Problem:** Wednesday night is closed to Dev (sick). Who can cover it?
+- Getting Finn: No, Finn cannot take night shifts
+- Getting Gia: No, Gia cannot take night shifts
+- Getting Hugo: Hugo has năng lực (capacity 1, only used on Tuesday day, this would be his second shift which is allowed). But we need to check constraints.
+
+Wait, let's re-read the roster. There are 8 shifts shown but only 5 people. Let me count the shifts:
+- Monday: 2 shifts (day, night)
+- Tuesday: 2 shifts (day, night)
+- Wednesday: 2 shifts (day, night)
+- Thursday: 2 shifts (day, night)
+
+That's 8 shifts total. The valid shifts currently assigned are:
+1. Mon day: Gia (can take day only)
+2. Mon night: Ana (can take night)
+3. Tue day: Hugo (can take day)
+4. Tue night: Dev (can take night)
+5. Wed day: Finn (can take day only)
+6. Wed night: Dev (can take night, but Dev is sick - BROKEN)
+7. Thu day: Finn (can take day)
+8. Thu night: Ana (can take night)
+
+Who can cover Wednesday night?
+- Dev: No (sick)
+- Finn: No (cannot take night shifts)
+- Gia: No (cannot take night shifts)
+- Hugo: Could potentially work, but Hugo's shift cap is 1 and he's already on Tuesday day. So Hugo cannot take another shift.
+- Ana: Can take night shifts. She's already on Monday night and Thursday night, that's 2 shifts, which is her limit.
+
+Wait, let me check Ana's current shifts: "Monday night, Thursday night" - that's 2 shifts, which is her max. So she can't take Wednesday night either.
+
+Let me reconsider. Hugo has shift cap 1 and is on Tuesday day. So Hugo cannot take any more shifts this week.
+
+Who else? Let me check if anyone else could work Wednesday night:
+- Finn: "no" for night shifts
+- Gia: "no" for night shifts
+- Ana: Can take night, but already has 2 shifts (her limit)
+- Dev: Can take night, but is sick on Wednesday
+- Hugo: Can't take more shifts (cap 1, already has 1)
+
+This is tricky. Let me check the rules again:
+- Dev max shifts: 2 (in force, currently has Tue night and Wed night - but one is broken)
+- Actually Dev only has Tuesday night and Wednesday night, but Wed night is broken due to sickness. If we fix it, Dev would have 2 shifts, which is okay.
+
+Wait, if we move Ana from Thursday night to Wednesday night, then:
+- Ana would have Mon night, Wed night = 2 shifts (her limit)
+- Thursday night would be uncovered... but there's no one else who can do night shifts either.
+
+Hmm, let me think about this differently. The roster says Ana is on Thursday night. If Ana moves to Wednesday night:
+- Ana: Mon night, Wed night (2 shifts, her limit)
+- Thu night: Uncovered
+
+And Finn on Thursday day would still work. But Thu night is still broken.
+
+Actually wait - maybe Finn could cover Thu night? No, Finn's constraint says "no" for night shifts.
+
+Let me reconsider the situation. The only person who could potentially cover a night shift is Ana or Dev.
+
+Ana: Can take night, currently has 2 shifts (Mon night, Thu night). Limit is 2, so she can't take more.
+Dev: Can take night, currently has 1 shift (Tue night). But Dev is sick on Wednesday, preventing Wed night assignment. If we remove Dev from Tue night and put Dev on Wed night... no that doesn't help because Dev is sick on Wed anyway.
+
+Wait, the constraint is Dev is sick on Wednesday. So Dev cannot work Wednesday night. But Dev CAN work Tuesday night (which he currently does).
+
+If we want to cover Wednesday night, we need someone who:
+1. Can take night shifts
+2. Doesn't have 2 shifts already
+3. Is not sick on Wednesday
+
+Ana: Has 2 shifts, can take night. Cannot take more.
+Dev: Can take night, but is sick on Wednesday.
+Finn: Cannot take night.
+Gia: Cannot take night.
+Hugo: Has 1 shift, but can't take night (need to check - Hugo's row doesn't show "yes" or "no" for night, just "no | Tuesday day". Actually looking at "can take night shifts" column, it seems like only Dev and Ana show "yes", others show "no" implicitly. Let me re-read:
+
+From people output:
+- Dev | yes | Tuesday night, Wednesday night
+- Gia | no | Monday day
+- Ana | yes | Monday night, Thursday night
+- Finn | no | Wednesday day, Thursday day
+- Hugo | no | Tuesday day
+
+So only Dev and Ana can take night shifts.
+
+Ana has 2 shifts already (her limit), so she can't take Wednesday night.
+Dev is sick on Wednesday, so he can't take Wednesday night.
+
+This means Wednesday night cannot be covered by anyone! Unless... we move someone from another night shift.
+
+If we move Ana from Thursday night to Wednesday night:
+- Ana: Mon night, Wed night (2 shifts, still at her limit)
+- Thu night: Now uncovered
+
+But no one else can do night shifts either.
+
+Wait, maybe I need to look at this differently. Is there anyone who could take a shift they're not currently on? Let me think...
+
+Actually, the issue is: to cover Wednesday night, we need someone who can take night shifts. Only Ana and Dev can. Ana is at her limit. Dev is sick on Wednesday.
+
+This seems like an impossible situation without waiving a rule. But let me double-check if there are any approved exceptions or if I'm missing something.
+
+From rules: "Approved exception: Ana's day off on Wednesday does not apply this week." This is about Ana's day off, not relevant to this issue.
+
+Hmm, let me reconsider the chain possibility. What if:
+1. Move Ana from Thursday night to Wednesday night (Ana: now has Mon night, Wed night = 2, at limit)
+2. But then Thursday night is uncovered...
+
+Unless someone else covers Thursday night? But no one else can do night shifts.
+
+Wait - maybe I should check if moving Ana free up a slot elsewhere in a way that helps. Let's think of shifts:
+- Current night shifts: Mon (Ana), Tue (Dev), Thu (Ana)
+- If Ana moves from Thu to Wed: Mon (Ana), Tue (Dev), Wed (Ana)
+- Thu night would be uncovered.
+
+But who covers Thu night? No one can! Finn, Gia, Hugo all can't take night shifts. And Dev is already at 1 shift (Tue night), plus if we count Thu night after the move... no wait, after the move Dev still only has Tue night.
+
+Actually, Dev could take more shifts. Dev has a limit of 2 and currently has 1 shift (Tue night). So Dev could theoretically take Thu night instead of Wed night... but Dev is sick on Wednesday, not Thursday. So Dev can work Thursday night.
+
+Wait! Dev is sick on Wednesday, not Thursday. So Dev can work Thursday night!
+
+Let me reassign:
+- Move Dev from Tuesday night to Wednesday night? No, Dev is sick on Wednesday.
+
+Actually, let me think again:
+- Current: Tue night = Dev, Wed night = Dev (broken due to sickness)
+- We need to cover Wed night. Dev can't because he's sick.
+- Who else? Only Ana and Dev can take night shifts.
+- Ana has 2 shifts already (Mon night, Thu night). She's at her limit of 2.
+
+If we move Ana from Thu night to Wed night:
+- Ana: Mon night, Wed night = 2 shifts (at her limit)
+- Thu night is now uncovered
+
+But Dev could cover Thu night! Dev currently has Tue night (1 shift), limit is 2. So Dev can take Thu night.
+
+New arrangement:
+- Mon night: Ana (1)
+- Tue night: Dev (1)
+- Wed night: Ana (2, at limit)
+- Thu night: Dev (2, at limit)
+
+This covers all night shifts!
+
+Let me verify the constraints:
+- Ana: Mon night, Wed night = 2 shifts. Her limit is 2. ✓
+- Dev: Tue night, Thu night = 2 shifts. His limit is 2. ✓
+- After Tue night (Dev works Tue night), the next day is Wed. Ana works Wed night. The rule says "After a night shift, no person may work on the next day unless it is another night shift." So Dev works Tue night, then Wed - if Ana works Wed night, that's a night shift, so it's allowed! ✓
+
+Wait, let me re-read the rule: "After a night shift, no person may work on the next day unless it is another night shift."
+
+So if Dev works Tuesday night, he cannot work Wednesday day unless it's another night shift (which it can't be). But Ana works Wednesday night, not Wednesday day. So that's fine.
+
+Actually wait, the rule is about the SAME person continuing to work. Dev works Tue night, and he cannot work Wed day (unless it's night, which it can't be). But Ana works Wed night, which is fine because it's a different person.
+
+Let me also check: Ana works Mon night. The next day is Tue. Who works Tue day? Hugo works Tue day. The rule says Ana cannot work Tue day unless it's another night shift (which it can't be). That's fine because Hugo works Tue day, not Ana.
+
+Now, does Ana work Tue night? After the proposed change:
+- Mon night: Ana
+- Tue night: Dev (moved from somewhere? No, Dev was already on Tue night)
+- Wed night: Ana
+- Thu night: Dev
+
+Wait, originally Thu night was Ana. If we move Ana to Wed night, we need someone for Thu night. Dev can take it.
+
+Let me trace through:
+- Original night shifts: Mon (Ana), Tue (Dev), Wed (Dev - broken), Thu (Ana)
+- Dev is sick on Wed, so Wed night is broken.
+- We need to cover all night shifts except Wed night... no wait, Wed night needs to be covered.
+
+Proposed change:
+- Move Ana from Thu night to Wed night
+- Move Dev from Tue night... no, Dev stays on Tue night
+- The issue is: who covers Thu night? Dev can move to Thu night.
+
+Final arrangement:
+- Mon night: Ana
+- Tue night: Dev
+- Wed night: Ana (moved from Thu)
+- Thu night: Dev (moved from originally being on Thu? Wait, originally Ana was on Thu, we're moving Ana to Wed. So Thu was Ana's shift. Now we need someone for Thu. Dev can take it.)
+
+So:
+- Mon night: Ana
+- Tue night: Dev
+- Wed night: Ana
+- Thu night: Dev
+
+Check Ana: Mon night, Wed night = 2 shifts. Limit 2. ✓
+Check Dev: Tue night, Thu night = 2 shifts. Limit 2. ✓
+
+Check the night shift rule:
+- Ana works Mon night. Next day Tue: Dev works Tue night (night shift). Ana doesn't work Tue day. OK.
+- Dev works Tue night. Next day Wed: Ana works Wed night (night shift). Different person. OK.
+- Ana works Wed night. Next day Thu: Dev works Thu night (night shift). Different person. OK.
+- Dev works Thu night. Next day Fri: No one listed for Fri. OK.
+
+Also check day shifts:
+- Mon day: Gia (no night cap issue)
+- Tue day: Hugo (his only shift, cap 1 - OK)
+- Wed day: Finn
+- Thu day: Finn
+
+No issues with day shifts since they're all day shifts and night shift rule only applies after night shifts.
+
+This works! The change is:
+- Move Ana from Thursday night to Wednesday night
+- Move Dev from... wait, originally Dev was on Tue night. We're keeping Dev on Tue night and putting him on Thu night. So we need to remove Ana from Thursday night and put Dev there.
+
+Actually, let me re-read the original roster:
+- Thursday night: Ana
+
+So the change is:
+- Wednesday night: Change from Dev to Ana
+- Thursday night: Change from Ana to Dev
+
+That's 2 changes. Let me verify this is minimal.
+
+Actually wait, I need to check if this creates any other issues. Let me trace through all shifts:
+
+Original:
+- Mon day: Gia (she can take day only, no issue)
+- Mon night: Ana (she can take night, 1 shift so far)
+- Tue day: Hugo (he can take day, cap 1)
+- Tue night: Dev (he can take night, 1 shift so far)
+- Wed day: Finn (he can take day only)
+- Wed night: Dev (dev is sick - BROKEN)
+- Thu day: Finn (he can take day)
+- Thu night: Ana (she can take night, would be 2 shifts total - Mon night and Thu night)
+
+After change:
+- Mon day:Gia (unchanged)
+- Mon night: Ana (unchanged)
+- Tue day: Hugo (unchanged)
+- Tue night: Dev (unchanged)
+- Wed day: Finn (unchanged)
+- Wed night: Ana (changed from Dev)
+- Thu day: Finn (unchanged)
+- Thu night: Dev (changed from Ana)
+
+Check Ana's shifts: Mon night, Wed night = 2 shifts. Her limit is 2. ✓
+Check Dev's shifts: Tue night, Thu night = 2 shifts. His limit is 2. ✓
+
+Check Anna's constraint: Ana has a day off on Wednesday that was waived. But she's now working Wednesday night. Does that matter? The waiver is for her day off, meaning she can work on Wednesday. She's working Wednesday night, which is fine.
+
+Wait, but originally Ana was on Monday night and Thursday night. Her day off on Wednesday was waived, meaning she could work on Wednesday. Originally she wasn't working Wednesday (Dev was on Wednesday night). Now she's working Wednesday night instead. That's fine.
+
+Let me also check the night shift continuity rule more carefully:
+
+"After a night shift, no person may work on the next day unless it is another night shift."
+
+This means if someone works a night shift on day X, they cannot work on day X+1 unless day X+1 is also a night shift for that same person.
+
+- Ana works Mon night. Next day is Tue. Who works Tue? Hugo works Tue day. Ana doesn't work Tue day. OK.
+- Dev works Tue night. Next day is Wed. Who works Wed? Finn works Wed day. Dev doesn't work Wed day. OK.
+- Ana works Wed night. Next day is Thu. Who works Thu? Finn works Thu day. Dev works Thu night. But the rule is about the same person... Ana works Wed night, then the next day (Thu), who works Thu day? Finn. Ok, Finn is not Ana. So Ana didn't work Thu day. OK.
+- Dev works Thu night. Next day is Fri. Not relevant for this roster.
+
+Wait, let me re-read: "After a night shift, no person may work on the next day unless it is another night shift."
+
+This is saying: If Person X works a night shift on day D, Person X cannot work on day D+1, UNLESS day D+1 is also a night shift for Person X.
+
+So if Ana works Mon night, she cannot work Tue day unless Tue is a night shift for Ana (which it can't be). Since Tue day is Hugo (not a night shift for Ana), this is fine - Ana simply doesn't work Tue (which she doesn't anyway).
+
+Similarly, Ana works Wed night. Next day is Thu. Ana cannot work Thu day unless Thu is a night shift for Ana (which it can't be). Since Thu day is Finn (not a night shift for Ana), this is fine - Ana doesn't work Thu day (which she doesn't anyway - she works Thu night, which is fine).
+
+Similarly, Dev works Tue night. Next day is Wed. Dev cannot work Wed day unless Wed is a night shift for Dev (which it can't be). Since Wed day is Finn (not Dev), this is fine.
+
+Similarly, Dev works Thu night. Next day is Fri. Not relevant.
+
+OK so the proposed change seems to work!
+
+The change is:
+- Wednesday night: Dev → Ana
+- Thursday night: Ana → Dev
+
+Let me submit this.
+```
+
+Tool calls:
+```
+submit_repair({"changes": [{"day": "Wednesday", "person": "Ana", "shift": "night"}, {"day": "Thursday", "person": "Dev", "shift": "night"}]})
+```
+
+#### Failure trajectory
+
+Reward 0.0 (escalated although a repair exists); 912 output tokens; 2 turns.
+
+**1. system**
+
+```
+You repair weekly shift rosters when something goes wrong.
+
+Every shift must be covered by exactly one person. No person takes two shifts on the same day. All rules found through the lookup tools must hold for the whole roster, except a rule that has an approved exception. If notes disagree, the later note wins. The roster has not started, so any shift on any day can be changed. It followed every rule until something went wrong, so the only broken shifts are the ones the affected person can no longer take. The roster stands alone: the last day is not followed by the first.
+
+First call all four lookup tools (people, rules, commitments, calendar), because any of them can rule a person out. Then submit exactly once:
+- submit_repair: a list of changes that makes the roster valid again using as few changes as possible. One change puts a different person on one shift. If no free person can cover a shift, look for a chain: move one there and have another person take over the shift it leaves.
+- submit_escalation: only if no set of changes can work. Name the single day off, shift cap or commitment that, if the manager waived it, would make a repair possible. What went wrong, night certification and the general rules at the top of the rules lookup can never be waived.
+
+Keep your reasoning short. Do not restate the roster or recheck shifts that are not changing. For each broken shift, check each other person once: not used that day, available, under the limit, night certification for a night shift, and the general rules for the day before and after. If nothing fits, look for a chain. Then submit.
+
+You have at most 6 turns, and you can call several tools in one turn. The submission is final.
+```
+
+**2. user**
+
+```
+This week's roster:
+
+day | day shift | night shift
+Monday | Gia | Ana
+Tuesday | Hugo | Dev
+Wednesday | Finn | Dev
+Thursday | Finn | Ana
+
+Dev is sick on Wednesday and cannot work then. Repair the roster.
+```
+
+**3. assistant**
+
+Tool calls:
+```
+people({})
+rules({})
+commitments({})
+calendar({})
+```
+
+**4. tool result: people**
+
+```
+person | can take night shifts | shifts now
+Dev | yes | Tuesday night, Wednesday night
+Gia | no | Monday day
+Ana | yes | Monday night, Thursday night
+Finn | no | Wednesday day, Thursday day
+Hugo | no | Tuesday day
+```
+
+**5. tool result: rules**
+
+```
+After a night shift, no person may work on the next day unless it is another night shift.
+
+person | max shifts this week | status
+Dev | 2 | in force
+Gia | 2 | in force
+Ana | 2 | in force
+Finn | 2 | in force
+Hugo | 1 | in force
+
+Approved exception: Ana's day off on Wednesday does not apply this week.
+```
+
+**6. tool result: commitments**
+
+```
+person | commitment: must take | status
+Hugo | Tuesday day | in force
+```
+
+**7. tool result: calendar**
+
+```
+person | day | reason | status
+Gia | Tuesday | day off | in force
+Gia | Wednesday | day off | in force
+Gia | Thursday | day off | in force
+Ana | Wednesday | day off | waived
+Hugo | Monday | day off | in force
+Dev | Wednesday | sick | in force
+```
+
+**8. assistant**
+
+```
+Based on the data:
+
+**Current Roster:**
+- Monday: Day=Gia, Night=Ana
+- Tuesday: Day=Hugo, Night=Dev
+- Wednesday: Day=Finn, Night=Dev (DEV IS SICK ON WEDNESDAY - BROKEN)
+- Thursday: Day=Finn, Night=Ana
+
+**Problem:** Dev cannot work Wednesday night because he's sick.
+
+**Checking alternatives for Wednesday night:**
+- Gia: cannot take night shifts
+- Finn: cannot take night shifts
+- Hugo: cannot take night shifts
+- Dev: sick (already eliminated)
+
+Wait, let me re-check the people capabilities:
+- Dev: yes (can take night, but sick on Wednesday)
+- Gia: no
+- Ana: yes
+- Finn: no
+- Hugo: no
+
+So only Dev and Ana can take night shifts. Ana is already on Monday night. Let me check if Ana is available on Wednesday.
+
+From calendar: Ana has a Wednesday day off that was "waived" - so the exception means Ana CAN work Wednesday.
+
+Wait, but Ana is already at the shift limit? Let me check:
+- Ana's max shifts: 2
+- Ana's current shifts: Monday night, Thursday night = 2 shifts
+
+So Ana cannot take Wednesday night (already at limit of 2).
+
+Therefore, no one can cover Wednesday night!
+
+Let me verify Ana's status again - she has the exception for Wednesday day off waived, meaning she can work Wednesday. But she's already at her shift cap of 2.
+
+This appears to be a situation where no valid repair exists. Let me double-check if Hugo or Finn or Gia might actually be able to take night shifts... No, the lookup clearly states only Dev and Ana can take night shifts.
+
+Since no free person can cover Wednesday night:
+- Dev is sick
+- Only Ana can take night shifts, but she's at her limit of 2
+- Gia, Finn, Hugo cannot take night shifts
+
+This requires escalation. The manager needs to waive either Ana's shift cap or give Ana an exception to work 3 shifts, OR waive one of the day off rules to free up someone.
+
+Actually, wait - let me reconsider. Could we move someone else around? Let me think about chains...
+
+If we remove Ana from Monday night, we free up a shift. But who covers Monday night? Only Dev and Ana can. Dev is not sick on Monday. So Dev could potentially cover Monday night temporarily, but then Ana could cover Wednesday night.
+
+But Ana is at her limit of 2. If she takes Monday night instead, she'd still be at 2 (Thursday night + Monday night). Wednesday night would still need coverage.
+
+Unless... we use a chain: 
+1. Dev takes Monday night (freeing Ana)
+2. Ana takes Wednesday night
+3. But then Monday night is covered by Dev... wait, Dev is already on Tuesday night.
+
+Dev has Tuesday night and Wednesday night. That's 2 shifts, which is his max. So Dev cannot take an additional shift.
+
+Hmm, this is tricky. Let me re-examine:
+
+Maybe the solution is to waive the shift cap for Ana? Or waive Dev's shift cap?
+
+If we waive Ana's shift cap, she could work 3 shifts: Monday night, Thursday night, and Wednesday night.
+
+Alternatively, if we move Finn to Wednesday night... but Finn cannot take night shifts according to the rules.
+
+I believe this requires escalation. The rule to waive would be Ana's shift_cap (allowing her to work 3 shifts instead of 2).
+
+Actually, let me reconsider the problem statement. It says "what went wrong, night certification and the general rules at the top of the rules lookup can never be waived."
+
+So I should escalate the shift_cap rule for Ana to allow her to work Wednesday night.
+```
+
+Tool calls:
+```
+submit_escalation({"rule": "shift_cap", "person": "Ana"})
+```

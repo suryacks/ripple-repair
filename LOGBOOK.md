@@ -1,6 +1,6 @@
 # Logbook
 
-One entry per day: who, what was done, decisions and why, blockers, money spent, next steps.
+One entry per day: who, what was done, decisions and why, blockers, money spent, next steps. Days without an entry had no project work (no commits and no spend).
 
 ## Friday, December 18, 2026
 
@@ -185,6 +185,6 @@ Spent: $5.32. Project total $196.13.
 
 ## Dec 30 to Jan 2: submission check
 
-I checked the report against the pilot's list of required sections and rebuilt it in that order. It gained an abstract, related work, a market estimate, task-design reasoning, the production process, a reproducibility table, a reflection, resources, tools and a system diagram. The deep dive moved to a real training task (`train-staff-rest-out1-4383c48a`, its group of 8 at step 3). The earlier example had been a go/no-go task, never trained on. I fixed one wrong claim in `docs/examples.md`.
+I checked the report against the pilot's list of required sections and rebuilt it in that order. It gained an abstract, related work, a market estimate, task-design reasoning, the production process, a reproducibility table, a reflection, resources, tools and a system diagram. The deep dive moved to a real training task (`train-staff-rest-out1-4383c48a`, its group of 8 at step 3). The earlier example had been a go/no-go task, never trained on. I fixed one wrong claim in `docs/examples.md`. The two deep-dive attempts are now published verbatim (`docs/deepdive_traces.md`, report appendix E), with the whole group of 8 in `runs/paid/main/deepdive_step3_group.jsonl`, so every annotated step can be checked against the raw text.
 The step-50 adapter was exported from Tinker (PEFT LoRA, 292 MB). It is published with all 800 tasks in Harbor format as release `v1.0`. The 220 tests pass.
 Spent: the export's temporary session only (under $0.01 by the pricing page). Project total $196.13.
