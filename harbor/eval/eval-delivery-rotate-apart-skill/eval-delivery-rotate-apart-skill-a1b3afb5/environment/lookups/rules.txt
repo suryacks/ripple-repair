@@ -1,0 +1,12 @@
+No driver may do the same type of route on two days in a row.
+Tariq and Chen may never work on the same day.
+
+driver | max routes this week | status
+Enzo | 1 | in force
+Tariq | 1 | in force
+Remy | 2 | in force
+Hilda | 2 | in force
+Chen | 2 | in force
+Gus | 2 | in force
+
+Approved exception: Remy's day off on Wednesday does not apply this week.

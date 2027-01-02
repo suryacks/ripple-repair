@@ -1,0 +1,19 @@
+schema_version = "1.4"
+artifacts = ["/app/answer.json"]
+
+[task]
+name = "ripple-repair/train-field-rest-apart-out2-ce6e3def"
+description = "Repair a schedule after something goes wrong, or name the one rule to waive"
+keywords = ["planning", "scheduling", "train-field-rest-apart-out2", "written"]
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 512
+
+[verifier]
+timeout_sec = 60.0
+environment_mode = "separate"

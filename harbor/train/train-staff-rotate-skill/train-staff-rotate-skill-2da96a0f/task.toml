@@ -1,0 +1,19 @@
+schema_version = "1.4"
+artifacts = ["/app/answer.json"]
+
+[task]
+name = "ripple-repair/train-staff-rotate-skill-2da96a0f"
+description = "Repair a roster after something goes wrong, or name the one rule to waive"
+keywords = ["planning", "scheduling", "train-staff-rotate-skill", "written"]
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 512
+
+[verifier]
+timeout_sec = 60.0
+environment_mode = "separate"

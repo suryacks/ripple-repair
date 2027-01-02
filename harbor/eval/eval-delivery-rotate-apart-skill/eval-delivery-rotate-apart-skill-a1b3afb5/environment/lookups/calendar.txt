@@ -1,0 +1,5 @@
+driver | day | reason | status
+Enzo | Wednesday | day off | in force
+Remy | Wednesday | day off | waived
+Hilda | Monday | day off | in force
+Chen | Monday | day off | in force

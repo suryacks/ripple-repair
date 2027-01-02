@@ -1,0 +1,6 @@
+instrument | can take overnight sessions | sessions now
+Lumen | yes | Monday overnight
+Jasper | yes | Tuesday overnight, Wednesday overnight
+Falcon | no | Monday daytime, Thursday daytime
+Prism | no | Wednesday daytime
+Kestrel | yes | Tuesday daytime, Thursday overnight

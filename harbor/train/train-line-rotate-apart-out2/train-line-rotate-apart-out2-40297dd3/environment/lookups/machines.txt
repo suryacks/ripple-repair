@@ -1,0 +1,4 @@
+1. All machines and their runs now: Nova: Monday short; Magnet: Monday long, Wednesday long; Delta: Thursday short; Lynx: Tuesday short, Thursday long; Jet: Tuesday long, Wednesday short.
+2. Every machine can take long runs unless a note says otherwise.
+3. Delta overheats on long runs, the cooling kit was removed.
+4. Nova overheats on long runs, the cooling kit was removed.

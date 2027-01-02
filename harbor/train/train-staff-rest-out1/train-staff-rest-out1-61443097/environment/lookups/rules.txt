@@ -1,0 +1,7 @@
+1. After a night shift, no person may work on the next day unless it is another night shift.
+2. Shifts for Noor this week: no more than 2.
+3. Elif can work at most 2 shift(s) this week.
+4. Mina can work at most 1 shift(s) this week.
+5. Please keep Ana to 1 shift(s) at most this week.
+6. Please keep Ben to 2 shift(s) at most this week.
+7. Approved by the manager: Ben's day off on Wednesday does not apply this week.

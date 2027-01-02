@@ -1,0 +1,10 @@
+1. After a frozen order, no supplier may work on the next week unless it is another frozen order.
+2. Teak and Larch may never work in the same week.
+3. Teak accepts at most 1 order(s) this month.
+4. Fir accepts at most 2 order(s) this month.
+5. Order limit for Koa this month: 2.
+6. Willow accepts at most 2 order(s) this month.
+7. Order limit for Larch this month: 1.
+8. Correction for Teak: the order limit this month is 2, not 1.
+9. Order limit for Alder this month: 2.
+10. Approved by the manager: Teak's contract for the Week 1 fresh order does not apply this month.

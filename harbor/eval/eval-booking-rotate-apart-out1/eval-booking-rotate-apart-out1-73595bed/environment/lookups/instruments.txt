@@ -1,0 +1,6 @@
+instrument | can take overnight sessions | sessions now
+Lumen | yes | Monday overnight, Wednesday daytime
+Beacon | yes | Monday daytime, Wednesday overnight
+Falcon | yes | Tuesday overnight, Thursday overnight
+Topaz | no | Thursday daytime
+Prism | no | Tuesday daytime

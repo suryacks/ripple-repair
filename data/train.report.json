@@ -1,0 +1,228 @@
+{
+ "tasks": 480,
+ "counts": {
+  "ripple0": 96,
+  "ripple1": 168,
+  "ripple2+": 96,
+  "escalate": 120
+ },
+ "share": {
+  "ripple0": 0.2,
+  "ripple1": 0.35,
+  "ripple2+": 0.2,
+  "escalate": 0.25
+ },
+ "versions": {
+  "structured": 240,
+  "written": 240
+ },
+ "version_by_kind": {
+  "ripple0": {
+   "structured": 48,
+   "written": 48
+  },
+  "ripple1": {
+   "written": 84,
+   "structured": 84
+  },
+  "ripple2+": {
+   "written": 48,
+   "structured": 48
+  },
+  "escalate": {
+   "structured": 60,
+   "written": 60
+  }
+ },
+ "twin_kinds": {
+  "ripple2+": 36,
+  "ripple0": 43,
+  "ripple1": 41
+ },
+ "min_changes": {
+  "1": 79,
+  "2": 170,
+  "3": 57,
+  "4": 44,
+  "5": 6,
+  "6": 4
+ },
+ "correction_changes_answer": 1,
+ "fixes_per_escalation": {
+  "1": 66,
+  "2": 54
+ },
+ "fix_types": {
+  "cap": 93,
+  "off": 69,
+  "lock": 12
+ },
+ "first_fit_by_kind": {
+  "ripple0": 1,
+  "ripple1": 0,
+  "ripple2+": 0,
+  "escalate": 0
+ },
+ "first_fit_overall": 0.2,
+ "naive_fit_overall": 0.06041666666666667,
+ "guess_on_escalations": {
+  "any rule": 0.15556637806637807,
+  "any day off": 0.14793650793650792,
+  "day off on the affected day": 0.18194444444444444,
+  "day off on or next to the affected day": 0.17444444444444443,
+  "any shift cap": 0.15166666666666667,
+  "cap of someone already at their cap": 0.19,
+  "any commitment": 0.1,
+  "commitment on the affected day": 0.041666666666666664,
+  "commitment on or next to the affected day": 0.09166666666666666,
+  "first day off listed on the affected day": 0.18333333333333332,
+  "first cap listed": 0.10833333333333334,
+  "first commitment listed": 0.1
+ },
+ "best_guess": "cap of someone already at their cap",
+ "best_guess_rate": 0.19,
+ "first_fit_then_best_guess": 0.2475,
+ "by_env": {
+  "train-delivery-rest-apart-out1": {
+   "tasks": 40,
+   "counts": {
+    "ripple0": 8,
+    "ripple1": 14,
+    "ripple2+": 8,
+    "escalate": 10
+   },
+   "first_fit": 0.2,
+   "set_best_guess": 0.05333333333333333
+  },
+  "train-delivery-rotate-out2": {
+   "tasks": 40,
+   "counts": {
+    "ripple0": 8,
+    "ripple1": 14,
+    "ripple2+": 8,
+    "escalate": 10
+   },
+   "first_fit": 0.2,
+   "set_best_guess": 0.24500000000000002
+  },
+  "train-delivery-rotate-skill": {
+   "tasks": 40,
+   "counts": {
+    "ripple0": 8,
+    "ripple1": 14,
+    "ripple2+": 8,
+    "escalate": 10
+   },
+   "first_fit": 0.2,
+   "set_best_guess": 0.21333333333333335
+  },
+  "train-field-rest-apart-out2": {
+   "tasks": 40,
+   "counts": {
+    "ripple0": 8,
+    "ripple1": 14,
+    "ripple2+": 8,
+    "escalate": 10
+   },
+   "first_fit": 0.2,
+   "set_best_guess": 0.195
+  },
+  "train-field-rest-skill": {
+   "tasks": 40,
+   "counts": {
+    "ripple0": 8,
+    "ripple1": 14,
+    "ripple2+": 8,
+    "escalate": 10
+   },
+   "first_fit": 0.2,
+   "set_best_guess": 0.19833333333333333
+  },
+  "train-field-rotate-out1": {
+   "tasks": 40,
+   "counts": {
+    "ripple0": 8,
+    "ripple1": 14,
+    "ripple2+": 8,
+    "escalate": 10
+   },
+   "first_fit": 0.2,
+   "set_best_guess": 0.0
+  },
+  "train-line-gap-out1": {
+   "tasks": 40,
+   "counts": {
+    "ripple0": 8,
+    "ripple1": 14,
+    "ripple2+": 8,
+    "escalate": 10
+   },
+   "first_fit": 0.2,
+   "set_best_guess": 0.24166666666666667
+  },
+  "train-line-rest-skill": {
+   "tasks": 40,
+   "counts": {
+    "ripple0": 8,
+    "ripple1": 14,
+    "ripple2+": 8,
+    "escalate": 10
+   },
+   "first_fit": 0.2,
+   "set_best_guess": 0.3416666666666667
+  },
+  "train-line-rotate-apart-out2": {
+   "tasks": 40,
+   "counts": {
+    "ripple0": 8,
+    "ripple1": 14,
+    "ripple2+": 8,
+    "escalate": 10
+   },
+   "first_fit": 0.2,
+   "set_best_guess": 0.26666666666666666
+  },
+  "train-staff-gap-apart-out1": {
+   "tasks": 40,
+   "counts": {
+    "ripple0": 8,
+    "ripple1": 14,
+    "ripple2+": 8,
+    "escalate": 10
+   },
+   "first_fit": 0.2,
+   "set_best_guess": 0.20833333333333334
+  },
+  "train-staff-rest-out1": {
+   "tasks": 40,
+   "counts": {
+    "ripple0": 8,
+    "ripple1": 14,
+    "ripple2+": 8,
+    "escalate": 10
+   },
+   "first_fit": 0.2,
+   "set_best_guess": 0.05
+  },
+  "train-staff-rotate-skill": {
+   "tasks": 40,
+   "counts": {
+    "ripple0": 8,
+    "ripple1": 14,
+    "ripple2+": 8,
+    "escalate": 10
+   },
+   "first_fit": 0.2,
+   "set_best_guess": 0.26666666666666666
+  }
+ },
+ "uses_first_listed_person": 0.3055555555555556,
+ "sha256": "b56fc992d45335dcddc97112a4a55d068e78c3f3bdbe63814debc91fa668900f",
+ "built_with": [
+  "--n=480",
+  "--seed=1",
+  "--split=train",
+  "--pool=1500",
+  "--envs=train"
+ ]
+}

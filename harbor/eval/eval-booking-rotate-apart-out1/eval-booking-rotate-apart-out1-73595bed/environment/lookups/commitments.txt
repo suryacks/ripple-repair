@@ -1,0 +1,2 @@
+instrument | reservation: must take | status
+Beacon | Wednesday overnight | in force

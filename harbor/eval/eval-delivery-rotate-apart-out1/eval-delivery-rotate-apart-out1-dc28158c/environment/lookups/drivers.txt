@@ -1,0 +1,7 @@
+driver | can take mountain routes | routes now
+Hilda | no | Monday coast, Wednesday city
+Otto | yes | Tuesday city, Wednesday mountain
+Juno | no | Tuesday coast
+Igor | no | Wednesday coast
+Klaus | yes | Monday mountain
+Paula | yes | Monday city, Tuesday mountain

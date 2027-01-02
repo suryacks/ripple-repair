@@ -1,0 +1,6 @@
+driver | day | reason | status
+Hilda | Tuesday | day off | in force
+Juno | Monday | day off | in force
+Juno | Wednesday | day off | in force
+Igor | Tuesday | day off | in force
+Paula | Tuesday | in court | in force

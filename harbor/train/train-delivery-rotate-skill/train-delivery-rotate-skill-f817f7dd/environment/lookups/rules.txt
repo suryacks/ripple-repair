@@ -1,0 +1,8 @@
+1. No driver may do the same type of route on two days in a row.
+2. Aldo can drive at most 2 route(s) this week.
+3. Driving hours allow Juno no more than 2 route(s) this week.
+4. Route limit for Enzo this week: 2.
+5. Chen can drive at most 1 route(s) this week.
+6. Driving hours allow Berta no more than 2 route(s) this week.
+7. Driving hours allow Sofia no more than 2 route(s) this week.
+8. Approved by the manager: Sofia's day off on Tuesday does not apply this week.

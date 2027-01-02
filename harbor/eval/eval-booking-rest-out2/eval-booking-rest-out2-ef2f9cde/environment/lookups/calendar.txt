@@ -1,0 +1,8 @@
+instrument | day | reason | status
+Jasper | Monday | service day | waived
+Jasper | Thursday | service day | in force
+Prism | Monday | service day | in force
+Prism | Thursday | service day | in force
+Kestrel | Monday | service day | in force
+Lumen | Monday | failed self-test | in force
+Lumen | Tuesday | failed self-test | in force

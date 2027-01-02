@@ -1,0 +1,16 @@
+{
+ "backend": "tinker",
+ "tasks": "data/eval.jsonl",
+ "tries": 4,
+ "limit": null,
+ "version": "assigned",
+ "think": false,
+ "max_tokens": 8192,
+ "workers": null,
+ "model": "Qwen/Qwen3.5-4B",
+ "checkpoint": null,
+ "out": "runs/paid/final/base",
+ "live": true,
+ "max_usd": 10.0,
+ "label": "Tinker"
+}

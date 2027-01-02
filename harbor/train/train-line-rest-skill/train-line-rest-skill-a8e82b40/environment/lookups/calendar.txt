@@ -1,0 +1,6 @@
+machine | day | reason | status
+Krypton | Thursday | maintenance | in force
+Quartz | Monday | maintenance | in force
+Quartz | Tuesday | maintenance | in force
+Jet | Tuesday | maintenance | in force
+Jet | Thursday | maintenance | in force

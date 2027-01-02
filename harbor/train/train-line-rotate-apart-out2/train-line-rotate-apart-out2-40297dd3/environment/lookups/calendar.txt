@@ -1,0 +1,9 @@
+1. The service crew has Delta on Tuesday.
+2. Magnet is down for maintenance on Tuesday.
+3. Thursday: maintenance booked on Jet.
+4. The service crew has Lynx on Tuesday.
+5. The service crew has Nova on Tuesday.
+6. The service crew has Jet on Monday.
+7. The service crew has Lynx on Monday.
+8. Lynx's maintenance has moved from Tuesday to Wednesday. The old date no longer applies.
+9. Magnet has jammed and cannot run on Wednesday and Thursday.

@@ -1,0 +1,11 @@
+No machine may work on two days in a row.
+Comet and Magnet may never work on the same day.
+
+machine | max runs this week | status
+Comet | 2 | in force
+Magnet | 2 | in force
+Sigma | 1 | in force
+Helix | 2 | in force
+Ion | 1 | in force
+
+Approved exception: Sigma's fixed run for the Tuesday long run does not apply this week.

@@ -1,0 +1,224 @@
+{
+ "label": "Tinker",
+ "stopped": null,
+ "attempts": 1280,
+ "tasks": 320,
+ "strict": {
+  "mean": 0.31640625,
+  "ci95": [
+   0.26640625,
+   0.36640625
+  ],
+  "n": 1280
+ },
+ "reward": 0.331640625,
+ "by_kind": {
+  "ripple0": {
+   "mean": 0.515625,
+   "ci95": [
+    0.421875,
+    0.61328125
+   ],
+   "n": 256
+  },
+  "ripple1": {
+   "mean": 0.32142857142857145,
+   "ci95": [
+    0.265625,
+    0.3794642857142857
+   ],
+   "n": 448
+  },
+  "ripple2+": {
+   "mean": 0.125,
+   "ci95": [
+    0.078125,
+    0.17578125
+   ],
+   "n": 256
+  },
+  "escalate": {
+   "mean": 0.303125,
+   "ci95": [
+    0.228125,
+    0.3875
+   ],
+   "n": 320
+  }
+ },
+ "by_version": {
+  "structured": {
+   "mean": 0.3265625,
+   "ci95": [
+    0.25898203592814373,
+    0.403125
+   ],
+   "n": 640
+  },
+  "written": {
+   "mean": 0.30625,
+   "ci95": [
+    0.24836601307189543,
+    0.36524822695035464
+   ],
+   "n": 640
+  }
+ },
+ "by_env": {
+  "eval-booking-gap-apart-skill": {
+   "mean": 0.25,
+   "ci95": [
+    0.1323529411764706,
+    0.38095238095238093
+   ],
+   "n": 80
+  },
+  "eval-booking-rest-apart-skill": {
+   "mean": 0.4125,
+   "ci95": [
+    0.21428571428571427,
+    0.618421052631579
+   ],
+   "n": 80
+  },
+  "eval-booking-rest-out2": {
+   "mean": 0.1625,
+   "ci95": [
+    0.0625,
+    0.2631578947368421
+   ],
+   "n": 80
+  },
+  "eval-booking-rotate-apart-out1": {
+   "mean": 0.15,
+   "ci95": [
+    0.0625,
+    0.25
+   ],
+   "n": 80
+  },
+  "eval-delivery-rotate-apart-out1": {
+   "mean": 0.325,
+   "ci95": [
+    0.2125,
+    0.4673913043478261
+   ],
+   "n": 80
+  },
+  "eval-delivery-rotate-apart-skill": {
+   "mean": 0.3,
+   "ci95": [
+    0.19318181818181818,
+    0.4342105263157895
+   ],
+   "n": 80
+  },
+  "eval-field-rest-apart-skill": {
+   "mean": 0.5375,
+   "ci95": [
+    0.3382352941176471,
+    0.7105263157894737
+   ],
+   "n": 80
+  },
+  "eval-field-rest-out2": {
+   "mean": 0.3625,
+   "ci95": [
+    0.2,
+    0.5131578947368421
+   ],
+   "n": 80
+  },
+  "eval-line-gap-apart-out2": {
+   "mean": 0.2125,
+   "ci95": [
+    0.125,
+    0.3157894736842105
+   ],
+   "n": 80
+  },
+  "eval-line-rest-out2": {
+   "mean": 0.325,
+   "ci95": [
+    0.175,
+    0.475
+   ],
+   "n": 80
+  },
+  "eval-staff-gap-apart-skill": {
+   "mean": 0.4125,
+   "ci95": [
+    0.275,
+    0.5625
+   ],
+   "n": 80
+  },
+  "eval-staff-rotate-apart-out1": {
+   "mean": 0.2625,
+   "ci95": [
+    0.1590909090909091,
+    0.36363636363636365
+   ],
+   "n": 80
+  },
+  "eval-supply-rest-apart-skill": {
+   "mean": 0.45,
+   "ci95": [
+    0.27380952380952384,
+    0.6195652173913043
+   ],
+   "n": 80
+  },
+  "eval-supply-rest-out2": {
+   "mean": 0.2375,
+   "ci95": [
+    0.1388888888888889,
+    0.32894736842105265
+   ],
+   "n": 80
+  },
+  "eval-supply-rotate-apart-out1": {
+   "mean": 0.2625,
+   "ci95": [
+    0.17045454545454544,
+    0.38333333333333336
+   ],
+   "n": 80
+  },
+  "eval-supply-rotate-apart-skill": {
+   "mean": 0.4,
+   "ci95": [
+    0.265625,
+    0.5526315789473685
+   ],
+   "n": 80
+  }
+ },
+ "mixed_tasks": 0.5875,
+ "premature_escalation": 0.10208333333333333,
+ "read_all_four": 0.99921875,
+ "malformed": 0.01953125,
+ "no_submission": 0.00078125,
+ "needed_last_call": 0.090625,
+ "truncated": 0,
+ "turns": 2.115625,
+ "tokens_out": 2572.9078125,
+ "tokens_in": 3584.79453125,
+ "reasons": {
+  "minimum repair": 308,
+  "breaks 2 rule(s)": 213,
+  "breaks 1 rule(s)": 195,
+  "breaks 3 rule(s)": 168,
+  "escalated although a repair exists": 98,
+  "working exception": 97,
+  "valid": 65,
+  "breaks 4 rule(s)": 47
+ },
+ "usd": 5.317214039999915,
+ "tokens": {
+  "prefill": 1410169,
+  "cached": 3178368,
+  "sample": 3293322,
+  "train": 0
+ }
+}

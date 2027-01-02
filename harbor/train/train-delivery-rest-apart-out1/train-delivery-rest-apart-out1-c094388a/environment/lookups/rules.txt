@@ -1,0 +1,12 @@
+After a mountain route, no driver may work on the next day unless it is another mountain route.
+Klaus and Paula may never work on the same day.
+
+driver | max routes this week | status
+Marco | 2 | in force
+Juno | 2 | in force
+Klaus | 1 | in force
+Paula | 2 | in force
+Berta | 2 | in force
+Gus | 1 | in force
+
+Approved exception: Berta's day off on Wednesday does not apply this week.

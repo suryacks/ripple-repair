@@ -1,0 +1,14 @@
+step 51/75 reward 0.469 strict 45.8% kept 16/18 cut off 0.0% early escalation 19.8% $2.17
+step 52/75 reward 0.430 strict 42.4% kept 16/18 cut off 0.0% early escalation 29.2% $4.51
+step 53/75 reward 0.460 strict 45.2% kept 16/21 cut off 0.0% early escalation 21.7% $6.74
+step 54/75 reward 0.439 strict 43.1% kept 16/18 cut off 0.0% early escalation 29.8% $8.86
+step 55/75 reward 0.556 strict 55.1% kept 16/17 cut off 0.0% early escalation 28.8% $10.95
+  dev after step 55: strict 52.0% ripple0 95% ripple1 50% ripple2+ 10% escalate 54%
+step 56/75 reward 0.546 strict 54.2% kept 16/18 cut off 0.0% early escalation 25.0% $13.43
+step 57/75 reward 0.435 strict 41.7% kept 16/21 cut off 0.0% early escalation 23.3% $15.73
+step 58/75 reward 0.415 strict 40.4% kept 16/17 cut off 0.0% early escalation 23.1% $17.73
+step 59/75 reward 0.427 strict 41.2% kept 16/17 cut off 0.0% early escalation 21.2% $19.94
+step 60/75 reward 0.442 strict 43.4% kept 16/19 cut off 0.0% early escalation 26.0% $22.28
+  dev after step 60: strict 51.0% ripple0 90% ripple1 50% ripple2+ 15% escalate 50%
+STOPPED early: no dev gain over 56.0% in the last 2 checkpoints
+best checkpoint on dev tasks: step 50 (56.0%) tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/sampler_weights/step050

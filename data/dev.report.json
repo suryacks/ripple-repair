@@ -1,0 +1,226 @@
+{
+ "tasks": 50,
+ "counts": {
+  "ripple0": 10,
+  "ripple1": 18,
+  "ripple2+": 10,
+  "escalate": 12
+ },
+ "share": {
+  "ripple0": 0.2,
+  "ripple1": 0.36,
+  "ripple2+": 0.2,
+  "escalate": 0.24
+ },
+ "versions": {
+  "written": 25,
+  "structured": 25
+ },
+ "version_by_kind": {
+  "ripple0": {
+   "structured": 5,
+   "written": 5
+  },
+  "ripple1": {
+   "written": 9,
+   "structured": 9
+  },
+  "ripple2+": {
+   "written": 5,
+   "structured": 5
+  },
+  "escalate": {
+   "structured": 6,
+   "written": 6
+  }
+ },
+ "twin_kinds": {
+  "ripple1": 3,
+  "ripple2+": 4,
+  "ripple0": 5
+ },
+ "min_changes": {
+  "1": 7,
+  "2": 20,
+  "3": 4,
+  "4": 6,
+  "5": 1
+ },
+ "correction_changes_answer": 1,
+ "fixes_per_escalation": {
+  "1": 5,
+  "2": 7
+ },
+ "fix_types": {
+  "cap": 10,
+  "off": 9
+ },
+ "first_fit_by_kind": {
+  "ripple0": 1,
+  "ripple1": 0,
+  "ripple2+": 0,
+  "escalate": 0
+ },
+ "first_fit_overall": 0.2,
+ "naive_fit_overall": 0.06,
+ "guess_on_escalations": {
+  "any rule": 0.16624579124579125,
+  "any day off": 0.17777777777777778,
+  "day off on the affected day": 0.16666666666666666,
+  "day off on or next to the affected day": 0.14722222222222223,
+  "any shift cap": 0.15,
+  "cap of someone already at their cap": 0.1875,
+  "any commitment": 0.0,
+  "commitment on the affected day": 0.0,
+  "commitment on or next to the affected day": 0.0,
+  "first day off listed on the affected day": 0.16666666666666666,
+  "first cap listed": 0.0,
+  "first commitment listed": 0.0
+ },
+ "best_guess": "cap of someone already at their cap",
+ "best_guess_rate": 0.1875,
+ "first_fit_then_best_guess": 0.245,
+ "by_env": {
+  "train-delivery-rest-apart-out1": {
+   "tasks": 4,
+   "counts": {
+    "ripple0": 0,
+    "ripple1": 2,
+    "ripple2+": 1,
+    "escalate": 1
+   },
+   "first_fit": 0,
+   "set_best_guess": 0.25
+  },
+  "train-delivery-rotate-out2": {
+   "tasks": 4,
+   "counts": {
+    "ripple0": 1,
+    "ripple1": 1,
+    "ripple2+": 1,
+    "escalate": 1
+   },
+   "first_fit": 0.25,
+   "set_best_guess": 0.4
+  },
+  "train-delivery-rotate-skill": {
+   "tasks": 4,
+   "counts": {
+    "ripple0": 1,
+    "ripple1": 1,
+    "ripple2+": 1,
+    "escalate": 1
+   },
+   "first_fit": 0.25,
+   "set_best_guess": 0.2
+  },
+  "train-field-rest-apart-out2": {
+   "tasks": 5,
+   "counts": {
+    "ripple0": 1,
+    "ripple1": 2,
+    "ripple2+": 1,
+    "escalate": 1
+   },
+   "first_fit": 0.2,
+   "set_best_guess": 0.2
+  },
+  "train-field-rest-skill": {
+   "tasks": 4,
+   "counts": {
+    "ripple0": 1,
+    "ripple1": 2,
+    "ripple2+": 0,
+    "escalate": 1
+   },
+   "first_fit": 0.25,
+   "set_best_guess": 0.2
+  },
+  "train-field-rotate-out1": {
+   "tasks": 4,
+   "counts": {
+    "ripple0": 1,
+    "ripple1": 1,
+    "ripple2+": 1,
+    "escalate": 1
+   },
+   "first_fit": 0.25,
+   "set_best_guess": 0.0
+  },
+  "train-line-gap-out1": {
+   "tasks": 4,
+   "counts": {
+    "ripple0": 1,
+    "ripple1": 1,
+    "ripple2+": 1,
+    "escalate": 1
+   },
+   "first_fit": 0.25,
+   "set_best_guess": 0.0
+  },
+  "train-line-rest-skill": {
+   "tasks": 4,
+   "counts": {
+    "ripple0": 1,
+    "ripple1": 2,
+    "ripple2+": 0,
+    "escalate": 1
+   },
+   "first_fit": 0.25,
+   "set_best_guess": 0.5
+  },
+  "train-line-rotate-apart-out2": {
+   "tasks": 3,
+   "counts": {
+    "ripple0": 0,
+    "ripple1": 1,
+    "ripple2+": 1,
+    "escalate": 1
+   },
+   "first_fit": 0,
+   "set_best_guess": 0.25
+  },
+  "train-staff-gap-apart-out1": {
+   "tasks": 4,
+   "counts": {
+    "ripple0": 1,
+    "ripple1": 1,
+    "ripple2+": 1,
+    "escalate": 1
+   },
+   "first_fit": 0.25,
+   "set_best_guess": 0.0
+  },
+  "train-staff-rest-out1": {
+   "tasks": 5,
+   "counts": {
+    "ripple0": 1,
+    "ripple1": 2,
+    "ripple2+": 1,
+    "escalate": 1
+   },
+   "first_fit": 0.2,
+   "set_best_guess": 0.0
+  },
+  "train-staff-rotate-skill": {
+   "tasks": 5,
+   "counts": {
+    "ripple0": 1,
+    "ripple1": 2,
+    "ripple2+": 1,
+    "escalate": 1
+   },
+   "first_fit": 0.2,
+   "set_best_guess": 0.25
+  }
+ },
+ "uses_first_listed_person": 0.42105263157894735,
+ "sha256": "7a436b897c25331473959c91978659426a03d8b4d84cc7b3d1b227e1db893ab7",
+ "built_with": [
+  "--n=50",
+  "--seed=1",
+  "--split=dev",
+  "--pool=400",
+  "--envs=train"
+ ]
+}

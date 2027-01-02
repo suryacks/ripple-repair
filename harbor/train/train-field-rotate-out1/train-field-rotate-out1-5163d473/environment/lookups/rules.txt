@@ -1,0 +1,11 @@
+No technician may do the same type of visit on two days in a row.
+
+technician | max visits this week | status
+Bea | 2 | in force
+Lena | 2 | in force
+Emil | 1 | in force
+Goran | 2 | in force
+Cyrus | 2 | in force
+Rafi | 2 | in force
+
+Approved exception: Goran's customer request for the Tuesday harbor visit does not apply this week.

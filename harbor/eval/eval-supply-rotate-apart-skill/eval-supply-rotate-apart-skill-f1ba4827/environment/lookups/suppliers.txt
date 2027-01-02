@@ -1,0 +1,4 @@
+1. All suppliers and their orders now: Spruce: Week 2 frozen; Dogwood: Week 3 fresh; Juniper: Week 3 dry; Pine: Week 1 frozen, Week 3 frozen; Cedar: Week 1 fresh, Week 2 dry; Koa: Week 1 dry, Week 2 fresh.
+2. Every supplier can take frozen orders unless a note says otherwise.
+3. Juniper has no cold trucks, so no frozen orders.
+4. Spruce no longer has cold trucks and cannot take any frozen order this month.

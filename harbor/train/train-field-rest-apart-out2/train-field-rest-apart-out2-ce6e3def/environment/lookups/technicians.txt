@@ -1,0 +1,5 @@
+1. All technicians and their visits now: Uma: Monday north; Rafi: Wednesday south; Dana: Tuesday north, Wednesday north; Milo: Monday harbor, Tuesday harbor; Nadia: Wednesday harbor; Ivo: Monday south, Tuesday south.
+2. Every technician can take harbor visits unless a note says otherwise.
+3. Dana has no harbor permit.
+4. Uma has no harbor permit.
+5. Ivo's harbor permit has expired, so no harbor visits.

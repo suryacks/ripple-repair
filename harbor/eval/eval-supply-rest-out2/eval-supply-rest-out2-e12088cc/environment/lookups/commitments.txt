@@ -1,0 +1,2 @@
+supplier | contract: must take | status
+Fir | Week 3 frozen | in force

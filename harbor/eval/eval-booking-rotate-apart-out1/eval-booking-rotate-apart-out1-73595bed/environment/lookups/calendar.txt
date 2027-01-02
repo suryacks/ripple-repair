@@ -1,0 +1,8 @@
+instrument | day | reason | status
+Lumen | Tuesday | service day | waived
+Beacon | Tuesday | service day | in force
+Beacon | Thursday | service day | in force
+Falcon | Wednesday | service day | in force
+Topaz | Tuesday | service day | in force
+Prism | Thursday | service day | in force
+Falcon | Tuesday | failed self-test | in force

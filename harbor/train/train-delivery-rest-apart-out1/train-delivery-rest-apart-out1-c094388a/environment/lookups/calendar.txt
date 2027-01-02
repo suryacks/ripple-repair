@@ -1,0 +1,5 @@
+driver | day | reason | status
+Berta | Monday | day off | in force
+Berta | Wednesday | day off | waived
+Gus | Wednesday | day off | in force
+Juno | Wednesday | in court | in force

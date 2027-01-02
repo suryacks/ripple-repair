@@ -1,0 +1,6 @@
+machine | can take long runs | runs now
+Comet | yes | Tuesday short, Thursday long
+Magnet | yes | Monday long, Wednesday short
+Sigma | yes | Tuesday long
+Helix | no | Monday short, Thursday short
+Ion | yes | Wednesday long

@@ -1,0 +1,3 @@
+1. All technicians and their visits now: Ivo: Monday north, Wednesday north; Lena: Monday harbor; Dana: Monday south, Tuesday harbor; Hana: Tuesday north, Wednesday harbor; Abel: Tuesday south; Oscar: Wednesday south.
+2. Every technician can take harbor visits unless a note says otherwise.
+3. Ivo's harbor permit has expired, so no harbor visits.

@@ -1,0 +1,6 @@
+1. All technicians and their visits now: Tomas: Monday north, Tuesday south; Goran: Monday south, Tuesday north; Lena: Monday harbor, Wednesday south; Cyrus: Wednesday north; Bea: Wednesday harbor; Oscar: Tuesday harbor.
+2. Every technician can take harbor visits unless a note says otherwise.
+3. Tomas has no harbor permit.
+4. Harbor security will not admit Cyrus.
+5. Goran has no harbor permit.
+6. Lena no longer has a harbor permit and cannot take any harbor visit this week.

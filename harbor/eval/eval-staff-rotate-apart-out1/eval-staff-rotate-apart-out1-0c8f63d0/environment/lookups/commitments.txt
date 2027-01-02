@@ -1,0 +1,2 @@
+person | commitment: must take | status
+Dev | Tuesday night | waived

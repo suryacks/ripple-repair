@@ -1,0 +1,4 @@
+1. All people and their shifts now: Elif: Monday day, Wednesday day; Noor: Wednesday night, Thursday night; Ben: Tuesday night, Thursday day; Ana: Tuesday day; Mina: Monday night.
+2. Every person can take night shifts unless a note says otherwise.
+3. Elif hasn't finished night certification, so no night shifts.
+4. No nights for Ana, the certificate has lapsed.

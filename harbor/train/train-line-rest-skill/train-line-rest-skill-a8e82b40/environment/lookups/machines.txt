@@ -1,0 +1,6 @@
+machine | can take long runs | runs now
+Krypton | yes | Monday short
+Magnet | yes | Tuesday long, Thursday long
+Quartz | no | Wednesday short, Thursday short
+Nova | no | Tuesday short, Wednesday long
+Jet | yes | Monday long

@@ -1,0 +1,10 @@
+After an overnight session, no instrument may work on the next day unless it is another overnight session.
+
+instrument | max sessions this week | status
+Lumen | 1 | in force
+Jasper | 2 | in force
+Falcon | 2 | in force
+Prism | 1 | in force
+Kestrel | 2 | in force
+
+Approved exception: Jasper's service day on Monday does not apply this week.

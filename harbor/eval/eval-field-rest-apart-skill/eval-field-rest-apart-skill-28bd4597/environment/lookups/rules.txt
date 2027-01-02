@@ -1,0 +1,12 @@
+After a harbor visit, no technician may work on the next day unless it is another harbor visit.
+Uma and Ivo may never work on the same day.
+
+technician | max visits this week | status
+Dana | 1 | waived
+Petra | 2 | in force
+Lena | 2 | in force
+Uma | 1 | in force
+Ivo | 2 | in force
+Selma | 1 | in force
+
+Approved exception: Dana's visit cap does not apply this week.

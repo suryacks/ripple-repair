@@ -1,0 +1,5 @@
+1. All machines and their runs now: Lynx: Monday short; Jet: Monday long, Thursday long; Gamma: Thursday short; Echo: Tuesday long, Wednesday long; Rotor: Tuesday short, Wednesday short.
+2. Every machine can take long runs unless a note says otherwise.
+3. Gamma has no cooling kit, so no long runs.
+4. Lynx overheats on long runs, the cooling kit was removed.
+5. Rotor has no cooling kit, so no long runs.

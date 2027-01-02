@@ -1,0 +1,6 @@
+person | can take night shifts | shifts now
+Jonas | yes | Monday night, Wednesday night
+Kira | no | Monday day
+Dev | yes | Tuesday night, Thursday day
+Caro | no | Tuesday day
+Hugo | yes | Wednesday day, Thursday night

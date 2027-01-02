@@ -1,0 +1,7 @@
+1. Rotor is down for maintenance on Monday.
+2. Jet is down for maintenance on Wednesday.
+3. Rotor is down for maintenance on Thursday.
+4. The service crew has Gamma on Monday.
+5. The service crew has Jet on Thursday.
+6. Jet's maintenance has moved from Thursday to Tuesday. The old date no longer applies.
+7. Jet has jammed and cannot run on Monday and Tuesday.

@@ -1,0 +1,7 @@
+driver | can take mountain routes | routes now
+Enzo | yes | Monday mountain, Wednesday coast
+Chen | no | Tuesday coast
+Gus | yes | Monday coast
+Otto | yes | Monday city
+Juno | yes | Tuesday mountain, Wednesday city
+Lola | yes | Tuesday city, Wednesday mountain

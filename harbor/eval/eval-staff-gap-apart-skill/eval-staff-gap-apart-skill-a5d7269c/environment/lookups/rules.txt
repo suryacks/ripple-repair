@@ -1,0 +1,8 @@
+1. No person may work on two days in a row.
+2. Rosa and Ben may never work on the same day.
+3. Shifts for Omar this week: no more than 2.
+4. Please keep Caro to 2 shift(s) at most this week.
+5. Ben's shift limit for the week is 2.
+6. Leo's shift limit for the week is 2.
+7. Rosa can work at most 2 shift(s) this week.
+8. Approved by the manager: Omar's commitment for the Wednesday night shift does not apply this week.

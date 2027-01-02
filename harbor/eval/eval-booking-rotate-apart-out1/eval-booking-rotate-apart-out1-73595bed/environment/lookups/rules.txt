@@ -1,0 +1,11 @@
+No instrument may do the same type of session on two days in a row.
+Lumen and Topaz may never work on the same day.
+
+instrument | max sessions this week | status
+Lumen | 2 | in force
+Beacon | 2 | in force
+Falcon | 2 | in force
+Topaz | 1 | in force
+Prism | 2 | in force
+
+Approved exception: Lumen's service day on Tuesday does not apply this week.

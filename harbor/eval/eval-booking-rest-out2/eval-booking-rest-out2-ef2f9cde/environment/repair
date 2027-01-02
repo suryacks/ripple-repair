@@ -1,0 +1,20 @@
+#!/usr/bin/env python3
+"""repair: look up facts, then submit one answer. Submitting gives no feedback."""
+import json, pathlib, sys
+HERE, ANSWER = pathlib.Path("/opt/facts"), pathlib.Path("/app/answer.json")
+LOOKUPS, WHEN, SLOT, WHO, RULES = (('instruments', 'rules', 'commitments', 'calendar'), 'day', 'session', 'instrument', ('service_day', 'session_limit', 'reservation'))
+USAGE = f"""usage:
+  repair {' | '.join(LOOKUPS)}
+  repair submit_repair '[{{"{WHEN}": "...", "{SLOT}": "...", "{WHO}": "..."}}]'
+  repair submit_escalation RULE {WHO.upper()} [{WHEN.upper()}]     RULE is {' or '.join(RULES)}"""
+a = sys.argv[1:]
+if len(a) == 1 and a[0] in LOOKUPS:
+    print((HERE / (a[0] + ".txt")).read_text())
+elif len(a) == 2 and a[0] == "submit_repair" or len(a) in (3, 4) and a[0] == "submit_escalation":
+    if ANSWER.exists():
+        sys.exit("An answer was already submitted.")
+    args = {"changes": a[1]} if a[0] == "submit_repair" else dict(zip(("rule", WHO, WHEN), a[1:]))
+    ANSWER.write_text(json.dumps({"tool": a[0], "args": args}))
+    print("Submitted.")
+else:
+    sys.exit(USAGE)

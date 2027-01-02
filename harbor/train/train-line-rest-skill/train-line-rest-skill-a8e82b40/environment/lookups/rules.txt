@@ -1,0 +1,10 @@
+After a long run, no machine may work on the next day unless it is another long run.
+
+machine | max runs this week | status
+Krypton | 1 | waived
+Magnet | 2 | in force
+Quartz | 2 | in force
+Nova | 2 | in force
+Jet | 1 | in force
+
+Approved exception: Krypton's run limit does not apply this week.

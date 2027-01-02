@@ -1,0 +1,8 @@
+1. After an overnight session, no instrument may work on the next day unless it is another overnight session.
+2. Lumen and Cobalt may never work on the same day.
+3. Glacier can take at most 2 session(s) this week.
+4. Cobalt can take at most 2 session(s) this week.
+5. Session limit for Argus this week: 1.
+6. Session limit for Lumen this week: 2.
+7. Mirage can take at most 2 session(s) this week.
+8. Approved by the manager: Cobalt's service day on Thursday does not apply this week.

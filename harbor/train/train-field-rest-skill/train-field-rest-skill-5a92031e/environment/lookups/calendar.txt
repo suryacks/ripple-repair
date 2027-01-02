@@ -1,0 +1,3 @@
+1. Wednesday is Oscar's day off.
+2. Goran is on leave on Monday.
+3. Goran's day off has moved from Monday to Wednesday. The old date no longer applies.

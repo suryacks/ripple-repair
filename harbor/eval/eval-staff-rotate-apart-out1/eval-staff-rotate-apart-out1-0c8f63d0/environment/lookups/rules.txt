@@ -1,0 +1,11 @@
+No person may do the same type of shift on two days in a row.
+Caro and Hugo may never work on the same day.
+
+person | max shifts this week | status
+Jonas | 2 | in force
+Kira | 2 | in force
+Dev | 2 | in force
+Caro | 1 | in force
+Hugo | 2 | in force
+
+Approved exception: Dev's commitment for the Tuesday night shift does not apply this week.

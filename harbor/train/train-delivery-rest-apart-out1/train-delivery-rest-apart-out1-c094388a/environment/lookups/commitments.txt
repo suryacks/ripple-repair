@@ -1,0 +1,2 @@
+driver | fixed route: must take | status
+Klaus | Wednesday city | in force

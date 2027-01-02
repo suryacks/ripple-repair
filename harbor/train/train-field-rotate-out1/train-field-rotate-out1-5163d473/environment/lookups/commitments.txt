@@ -1,0 +1,2 @@
+technician | customer request: must take | status
+Goran | Tuesday harbor | waived

@@ -1,0 +1,4 @@
+1. All drivers and their routes now: Enzo: Monday mountain, Tuesday city; Chen: Wednesday coast; Berta: Monday city, Wednesday mountain; Aldo: Tuesday mountain, Wednesday city; Sofia: Monday coast; Juno: Tuesday coast.
+2. Every driver can take mountain routes unless a note says otherwise.
+3. Chen is not trained for mountain roads.
+4. Enzo no longer has mountain training and cannot take any mountain route this week.

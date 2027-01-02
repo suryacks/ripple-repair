@@ -1,0 +1,12 @@
+No driver may do the same type of route on two days in a row.
+Igor and Klaus may never work on the same day.
+
+driver | max routes this week | status
+Hilda | 2 | in force
+Otto | 2 | in force
+Juno | 2 | in force
+Igor | 1 | in force
+Klaus | 1 | in force
+Paula | 2 | in force
+
+Approved exception: Igor's fixed route for the Wednesday coast route does not apply this week.

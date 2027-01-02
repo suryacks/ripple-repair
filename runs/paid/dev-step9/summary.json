@@ -1,0 +1,192 @@
+{
+ "label": "Tinker",
+ "stopped": null,
+ "attempts": 100,
+ "tasks": 50,
+ "strict": {
+  "mean": 0.37,
+  "ci95": [
+   0.2708333333333333,
+   0.4528301886792453
+  ],
+  "n": 100
+ },
+ "reward": 0.37,
+ "by_kind": {
+  "ripple0": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 20
+  },
+  "ripple1": {
+   "mean": 0.2222222222222222,
+   "ci95": [
+    0.11764705882352941,
+    0.3235294117647059
+   ],
+   "n": 36
+  },
+  "ripple2+": {
+   "mean": 0.05,
+   "ci95": [
+    0.0,
+    0.15
+   ],
+   "n": 20
+  },
+  "escalate": {
+   "mean": 0.3333333333333333,
+   "ci95": [
+    0.08333333333333333,
+    0.5833333333333334
+   ],
+   "n": 24
+  }
+ },
+ "by_version": {
+  "structured": {
+   "mean": 0.4,
+   "ci95": [
+    0.22727272727272727,
+    0.6
+   ],
+   "n": 50
+  },
+  "written": {
+   "mean": 0.34,
+   "ci95": [
+    0.23076923076923078,
+    0.45652173913043476
+   ],
+   "n": 50
+  }
+ },
+ "by_env": {
+  "train-delivery-rest-apart-out1": {
+   "mean": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n": 8
+  },
+  "train-delivery-rotate-out2": {
+   "mean": 0.25,
+   "ci95": [
+    0.0,
+    0.5
+   ],
+   "n": 8
+  },
+  "train-delivery-rotate-skill": {
+   "mean": 0.375,
+   "ci95": [
+    0.0,
+    0.5
+   ],
+   "n": 8
+  },
+  "train-field-rest-apart-out2": {
+   "mean": 0.5,
+   "ci95": [
+    0.0,
+    0.8333333333333334
+   ],
+   "n": 10
+  },
+  "train-field-rest-skill": {
+   "mean": 0.375,
+   "ci95": [
+    0.0,
+    0.5
+   ],
+   "n": 8
+  },
+  "train-field-rotate-out1": {
+   "mean": 0.375,
+   "ci95": [
+    0.0,
+    1.0
+   ],
+   "n": 8
+  },
+  "train-line-gap-out1": {
+   "mean": 0.25,
+   "ci95": [
+    0.0,
+    1.0
+   ],
+   "n": 8
+  },
+  "train-line-rest-skill": {
+   "mean": 0.625,
+   "ci95": [
+    0.0,
+    1.0
+   ],
+   "n": 8
+  },
+  "train-line-rotate-apart-out2": {
+   "mean": 0.16666666666666666,
+   "ci95": [
+    0.0,
+    0.25
+   ],
+   "n": 6
+  },
+  "train-staff-gap-apart-out1": {
+   "mean": 0.375,
+   "ci95": [
+    0.0,
+    1.0
+   ],
+   "n": 8
+  },
+  "train-staff-rest-out1": {
+   "mean": 0.5,
+   "ci95": [
+    0.0,
+    0.8571428571428571
+   ],
+   "n": 10
+  },
+  "train-staff-rotate-skill": {
+   "mean": 0.5,
+   "ci95": [
+    0.0,
+    0.8333333333333334
+   ],
+   "n": 10
+  }
+ },
+ "mixed_tasks": 0.18,
+ "premature_escalation": 0.3026315789473684,
+ "read_all_four": 0.98,
+ "malformed": 0.07,
+ "no_submission": 0,
+ "needed_last_call": 0.75,
+ "truncated": 0,
+ "turns": 2.75,
+ "tokens_out": 7600.58,
+ "tokens_in": 10056.05,
+ "reasons": {
+  "minimum repair": 29,
+  "escalated although a repair exists": 23,
+  "breaks 1 rule(s)": 13,
+  "breaks 2 rule(s)": 8,
+  "working exception": 8,
+  "malformed": 7,
+  "this exception does not help": 4,
+  "breaks 3 rule(s)": 4
+ },
+ "usd": 0.4577338199999979,
+ "tokens": {
+  "prefill": 719909,
+  "cached": 285696,
+  "sample": 760058,
+  "train": 0
+ }
+}

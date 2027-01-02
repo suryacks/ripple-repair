@@ -1,0 +1,11 @@
+No driver may do the same type of route on two days in a row.
+
+driver | max routes this week | status
+Enzo | 2 | in force
+Chen | 1 | in force
+Gus | 2 | in force
+Otto | 1 | in force
+Juno | 2 | waived
+Lola | 2 | in force
+
+Approved exception: Juno's route cap does not apply this week.

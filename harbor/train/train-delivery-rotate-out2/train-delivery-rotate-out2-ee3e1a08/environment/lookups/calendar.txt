@@ -1,0 +1,8 @@
+driver | day | reason | status
+Enzo | Tuesday | day off | in force
+Gus | Tuesday | day off | in force
+Gus | Wednesday | day off | in force
+Otto | Wednesday | day off | in force
+Juno | Monday | day off | in force
+Juno | Tuesday | in court | in force
+Juno | Wednesday | in court | in force

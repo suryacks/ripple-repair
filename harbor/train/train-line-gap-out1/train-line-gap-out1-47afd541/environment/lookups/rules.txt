@@ -1,0 +1,10 @@
+No machine may work on two days in a row.
+
+machine | max runs this week | status
+Nova | 2 | in force
+Gamma | 2 | in force
+Lynx | 2 | in force
+Quartz | 2 | in force
+Echo | 2 | in force
+
+Approved exception: Lynx's fixed run for the Thursday short run does not apply this week.

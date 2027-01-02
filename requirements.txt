@@ -1,0 +1,8 @@
+ortools==9.15.6755
+pytest==9.2.0
+pytest-xdist==3.9.0
+tinker==0.43.0
+tinker-cookbook==0.5.9
+tokenizers==0.23.3
+torch==2.16.0
+transformers==5.27.1

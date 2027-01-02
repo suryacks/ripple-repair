@@ -1,0 +1,19 @@
+schema_version = "1.4"
+artifacts = ["/app/answer.json"]
+
+[task]
+name = "ripple-repair/train-line-gap-out1-47afd541"
+description = "Repair a plan after something goes wrong, or name the one rule to waive"
+keywords = ["planning", "scheduling", "train-line-gap-out1", "structured"]
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 512
+
+[verifier]
+timeout_sec = 60.0
+environment_mode = "separate"

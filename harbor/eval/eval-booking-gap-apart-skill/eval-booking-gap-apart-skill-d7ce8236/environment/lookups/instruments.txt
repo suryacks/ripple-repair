@@ -1,0 +1,5 @@
+1. All instruments and their sessions now: Lumen: Monday daytime, Wednesday daytime; Kestrel: Monday overnight, Wednesday overnight; Halo: Tuesday overnight, Thursday overnight; Ember: Tuesday daytime; Indigo: Thursday daytime.
+2. Every instrument can take overnight sessions unless a note says otherwise.
+3. Indigo cannot be monitored remotely.
+4. No overnight sessions on Lumen, its remote monitoring is off.
+5. Kestrel no longer has remote monitoring and cannot take any overnight session this week.

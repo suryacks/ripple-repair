@@ -1,0 +1,10 @@
+technician | day | reason | status
+Lena | Tuesday | day off | in force
+Lena | Wednesday | day off | in force
+Emil | Tuesday | day off | in force
+Emil | Wednesday | day off | in force
+Goran | Monday | day off | in force
+Cyrus | Monday | day off | in force
+Cyrus | Tuesday | day off | in force
+Rafi | Wednesday | day off | in force
+Rafi | Tuesday | van broken down | in force

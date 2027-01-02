@@ -1,0 +1,9 @@
+1. No supplier may do the same type of order on two weeks in a row.
+2. Ivy and Hazel may never work in the same week.
+3. Order limit for Pine this month: 2.
+4. Order limit for Koa this month: 2.
+5. Our credit line allows Ivy no more than 1 order(s) this month.
+6. Hazel accepts at most 2 order(s) this month.
+7. Juniper accepts at most 1 order(s) this month.
+8. Maple accepts at most 1 order(s) this month.
+9. Approved by the manager: Koa's order limit does not apply this month.

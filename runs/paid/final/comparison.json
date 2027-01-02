@@ -1,0 +1,294 @@
+{
+ "overall": {
+  "base": 0.1515625,
+  "trained": 0.4765625,
+  "gain": 0.325,
+  "environments": 16,
+  "attempts": [
+   1280,
+   1280
+  ],
+  "ci95": [
+   0.28125,
+   0.36953125
+  ]
+ },
+ "familiar_domains": {
+  "base": 0.1546875,
+  "trained": 0.4859375,
+  "gain": 0.33125000000000004,
+  "environments": 8,
+  "attempts": [
+   640,
+   640
+  ],
+  "ci95": [
+   0.265625,
+   0.39531249999999996
+  ]
+ },
+ "new_domains": {
+  "base": 0.1484375,
+  "trained": 0.4671875,
+  "gain": 0.31875,
+  "environments": 8,
+  "attempts": [
+   640,
+   640
+  ],
+  "ci95": [
+   0.259375,
+   0.37968749999999996
+  ]
+ },
+ "by_kind": {
+  "ripple0": {
+   "base": 0.421875,
+   "trained": 0.90625,
+   "gain": 0.484375,
+   "environments": 16,
+   "attempts": [
+    256,
+    256
+   ],
+   "ci95": [
+    0.37890625,
+    0.58984375
+   ]
+  },
+  "ripple1": {
+   "base": 0.08705357142857142,
+   "trained": 0.4575892857142857,
+   "gain": 0.3705357142857143,
+   "environments": 16,
+   "attempts": [
+    448,
+    448
+   ],
+   "ci95": [
+    0.3013392857142857,
+    0.4375
+   ]
+  },
+  "ripple2+": {
+   "base": 0.015625,
+   "trained": 0.1484375,
+   "gain": 0.1328125,
+   "environments": 16,
+   "attempts": [
+    256,
+    256
+   ],
+   "ci95": [
+    0.078125,
+    0.19140625
+   ]
+  },
+  "escalate": {
+   "base": 0.134375,
+   "trained": 0.421875,
+   "gain": 0.2875,
+   "environments": 16,
+   "attempts": [
+    320,
+    320
+   ],
+   "ci95": [
+    0.2375,
+    0.346875
+   ]
+  }
+ },
+ "by_version": {
+  "structured": {
+   "base": 0.1609375,
+   "trained": 0.4875,
+   "gain": 0.3265625,
+   "environments": 16,
+   "attempts": [
+    640,
+    640
+   ],
+   "ci95": [
+    0.2652027027027027,
+    0.3840782122905028
+   ]
+  },
+  "written": {
+   "base": 0.1421875,
+   "trained": 0.465625,
+   "gain": 0.32343750000000004,
+   "environments": 16,
+   "attempts": [
+    640,
+    640
+   ],
+   "ci95": [
+    0.2684563758389261,
+    0.3786549707602339
+   ]
+  }
+ },
+ "by_env": {
+  "eval-booking-gap-apart-skill": {
+   "base": 0.2,
+   "trained": 0.4125,
+   "gain": 0.21249999999999997,
+   "environments": 1,
+   "attempts": [
+    80,
+    80
+   ]
+  },
+  "eval-booking-rest-apart-skill": {
+   "base": 0.1375,
+   "trained": 0.5375,
+   "gain": 0.39999999999999997,
+   "environments": 1,
+   "attempts": [
+    80,
+    80
+   ]
+  },
+  "eval-booking-rest-out2": {
+   "base": 0.1625,
+   "trained": 0.3875,
+   "gain": 0.225,
+   "environments": 1,
+   "attempts": [
+    80,
+    80
+   ]
+  },
+  "eval-booking-rotate-apart-out1": {
+   "base": 0.1875,
+   "trained": 0.4375,
+   "gain": 0.25,
+   "environments": 1,
+   "attempts": [
+    80,
+    80
+   ]
+  },
+  "eval-delivery-rotate-apart-out1": {
+   "base": 0.05,
+   "trained": 0.3875,
+   "gain": 0.3375,
+   "environments": 1,
+   "attempts": [
+    80,
+    80
+   ]
+  },
+  "eval-delivery-rotate-apart-skill": {
+   "base": 0.0625,
+   "trained": 0.525,
+   "gain": 0.4625,
+   "environments": 1,
+   "attempts": [
+    80,
+    80
+   ]
+  },
+  "eval-field-rest-apart-skill": {
+   "base": 0.3125,
+   "trained": 0.5,
+   "gain": 0.1875,
+   "environments": 1,
+   "attempts": [
+    80,
+    80
+   ]
+  },
+  "eval-field-rest-out2": {
+   "base": 0.05,
+   "trained": 0.45,
+   "gain": 0.4,
+   "environments": 1,
+   "attempts": [
+    80,
+    80
+   ]
+  },
+  "eval-line-gap-apart-out2": {
+   "base": 0.175,
+   "trained": 0.3625,
+   "gain": 0.1875,
+   "environments": 1,
+   "attempts": [
+    80,
+    80
+   ]
+  },
+  "eval-line-rest-out2": {
+   "base": 0.2375,
+   "trained": 0.5625,
+   "gain": 0.325,
+   "environments": 1,
+   "attempts": [
+    80,
+    80
+   ]
+  },
+  "eval-staff-gap-apart-skill": {
+   "base": 0.1375,
+   "trained": 0.5625,
+   "gain": 0.425,
+   "environments": 1,
+   "attempts": [
+    80,
+    80
+   ]
+  },
+  "eval-staff-rotate-apart-out1": {
+   "base": 0.2125,
+   "trained": 0.5375,
+   "gain": 0.32499999999999996,
+   "environments": 1,
+   "attempts": [
+    80,
+    80
+   ]
+  },
+  "eval-supply-rest-apart-skill": {
+   "base": 0.175,
+   "trained": 0.5625,
+   "gain": 0.3875,
+   "environments": 1,
+   "attempts": [
+    80,
+    80
+   ]
+  },
+  "eval-supply-rest-out2": {
+   "base": 0.1375,
+   "trained": 0.4,
+   "gain": 0.2625,
+   "environments": 1,
+   "attempts": [
+    80,
+    80
+   ]
+  },
+  "eval-supply-rotate-apart-out1": {
+   "base": 0.025,
+   "trained": 0.475,
+   "gain": 0.44999999999999996,
+   "environments": 1,
+   "attempts": [
+    80,
+    80
+   ]
+  },
+  "eval-supply-rotate-apart-skill": {
+   "base": 0.1625,
+   "trained": 0.525,
+   "gain": 0.36250000000000004,
+   "environments": 1,
+   "attempts": [
+    80,
+    80
+   ]
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "backend": "tinker",
+ "tasks": "data/gonogo.jsonl",
+ "tries": 8,
+ "limit": null,
+ "version": "assigned",
+ "think": false,
+ "max_tokens": 8192,
+ "workers": null,
+ "model": "Qwen/Qwen3.5-4B",
+ "checkpoint": null,
+ "out": "runs/paid/baseline",
+ "live": true,
+ "max_usd": 5.0,
+ "label": "Tinker"
+}

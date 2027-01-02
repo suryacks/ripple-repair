@@ -1,0 +1,6 @@
+supplier | week | reason | status
+Koa | Week 3 | closure | in force
+Larch | Week 2 | closure | in force
+Rowan | Week 2 | closure | in force
+Pine | Week 2 | warehouse flooded | in force
+Pine | Week 3 | warehouse flooded | in force

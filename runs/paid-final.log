@@ -1,0 +1,176 @@
+final: 320 evaluation tasks x 4 tries on the untrained and the trained model, half the cap each
+hard cap $20
+  python -m ripple.evaluate --backend tinker --max-tokens 8192 --tasks data/eval.jsonl --tries 4 --out runs/paid/final/base --live --max-usd 10.0
+  python -m ripple.evaluate --backend tinker --max-tokens 8192 --tasks data/eval.jsonl --tries 4 --checkpoint tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/sampler_weights/step050 --out runs/paid/final/trained --live --max-usd 10.0
+  python -m ripple.compare --base runs/paid/final/base --trained runs/paid/final/trained --out runs/paid/final/comparison.json
+Tinker | 320 tasks x 4 tries, 1280 to run
+C:\Base\Projects\idle-factory\ripple\rollout.py:264: FutureWarning: Using the future as the SamplingClient is deprecated; call .result() on it, or await it, to get the SamplingClient first
+  res = self.client.sample(
+25 done, strict 4.0%, 5s
+50 done, strict 4.0%, 11s
+75 done, strict 14.7%, 40s
+100 done, strict 12.0%, 47s
+125 done, strict 10.4%, 51s
+150 done, strict 10.0%, 55s
+175 done, strict 11.4%, 65s
+200 done, strict 12.5%, 73s
+225 done, strict 12.9%, 84s
+250 done, strict 13.6%, 92s
+275 done, strict 13.8%, 105s
+300 done, strict 14.0%, 113s
+325 done, strict 13.5%, 118s
+350 done, strict 14.3%, 126s
+375 done, strict 13.6%, 133s
+400 done, strict 14.8%, 142s
+425 done, strict 15.3%, 148s
+450 done, strict 15.3%, 155s
+475 done, strict 16.0%, 160s
+500 done, strict 15.4%, 169s
+525 done, strict 15.4%, 178s
+550 done, strict 14.7%, 186s
+575 done, strict 14.6%, 192s
+600 done, strict 14.2%, 201s
+625 done, strict 13.9%, 210s
+650 done, strict 14.2%, 223s
+675 done, strict 14.8%, 231s
+700 done, strict 15.0%, 239s
+725 done, strict 14.9%, 247s
+750 done, strict 14.7%, 252s
+775 done, strict 14.6%, 258s
+800 done, strict 14.5%, 266s
+825 done, strict 14.5%, 274s
+850 done, strict 14.7%, 281s
+875 done, strict 14.4%, 286s
+900 done, strict 14.4%, 295s
+925 done, strict 14.4%, 304s
+950 done, strict 14.8%, 312s
+975 done, strict 15.1%, 319s
+1000 done, strict 15.1%, 324s
+1025 done, strict 15.1%, 329s
+1050 done, strict 15.0%, 338s
+1075 done, strict 15.1%, 346s
+1100 done, strict 15.0%, 353s
+1125 done, strict 14.8%, 362s
+1150 done, strict 14.9%, 371s
+1175 done, strict 14.9%, 377s
+1200 done, strict 14.9%, 383s
+1225 done, strict 15.3%, 393s
+1250 done, strict 15.2%, 413s
+1275 done, strict 15.1%, 429s
+strict success      15.2% [11.6%, 18.8%]  n=1280   mean reward 0.155
+  ripple0           42.2% [32.4%, 52.0%]  n=256
+  ripple1            8.7% [5.8%, 11.8%]  n=448
+  ripple2+           1.6% [0.0%, 3.5%]  n=256
+  escalate          13.4% [7.5%, 20.6%]  n=320
+  structured        16.1% [11.9%, 21.0%]  n=640
+  written           14.2% [9.8%, 18.8%]  n=640
+mixed_tasks            32.5%
+premature_escalation   11.9%
+read_all_four          99.5%
+malformed              5.4%
+no_submission          0.0%
+needed_last_call       33.8%
+truncated              0.0%
+turns 2.3, tokens out 3650, tokens in 5872 per attempt
+reasons {'breaks 3 rule(s)': 195, 'breaks 2 rule(s)': 185, 'breaks 1 rule(s)': 166, 'breaks 4 rule(s)': 151, 'minimum repair': 151, 'escalated although a repair exists': 114, 'breaks 5 rule(s)': 85, 'malformed': 69}
+go/no-go: In range, but only 32% of tasks are mixed (need 50%): adjust difficulty 
+wrote runs\paid\final\base
+Tinker | 320 tasks x 4 tries, 1280 to run
+C:\Base\Projects\idle-factory\ripple\rollout.py:264: FutureWarning: Using the future as the SamplingClient is deprecated; call .result() on it, or await it, to get the SamplingClient first
+  res = self.client.sample(
+25 done, strict 76.0%, 41s
+50 done, strict 58.0%, 44s
+75 done, strict 56.0%, 57s
+100 done, strict 55.0%, 82s
+125 done, strict 52.8%, 87s
+150 done, strict 52.0%, 105s
+175 done, strict 50.3%, 122s
+200 done, strict 48.5%, 131s
+225 done, strict 48.4%, 148s
+250 done, strict 50.8%, 164s
+275 done, strict 50.9%, 178s
+300 done, strict 50.0%, 191s
+325 done, strict 51.4%, 206s
+350 done, strict 50.3%, 221s
+375 done, strict 50.4%, 236s
+400 done, strict 49.5%, 248s
+425 done, strict 50.1%, 265s
+450 done, strict 49.1%, 279s
+475 done, strict 48.2%, 295s
+500 done, strict 48.4%, 307s
+525 done, strict 48.6%, 319s
+550 done, strict 49.3%, 332s
+575 done, strict 48.7%, 347s
+600 done, strict 48.5%, 359s
+625 done, strict 48.5%, 372s
+650 done, strict 49.4%, 387s
+675 done, strict 49.3%, 401s
+700 done, strict 48.7%, 413s
+725 done, strict 49.0%, 430s
+750 done, strict 49.3%, 443s
+775 done, strict 48.9%, 453s
+800 done, strict 48.5%, 468s
+825 done, strict 48.5%, 483s
+850 done, strict 48.4%, 497s
+875 done, strict 48.5%, 510s
+900 done, strict 48.2%, 521s
+925 done, strict 48.1%, 538s
+950 done, strict 48.5%, 550s
+975 done, strict 48.7%, 565s
+1000 done, strict 48.8%, 578s
+1025 done, strict 48.7%, 592s
+1050 done, strict 48.5%, 608s
+1075 done, strict 48.2%, 622s
+1100 done, strict 48.1%, 633s
+1125 done, strict 48.1%, 652s
+1150 done, strict 47.9%, 665s
+1175 done, strict 47.6%, 680s
+1200 done, strict 47.9%, 691s
+1225 done, strict 47.8%, 706s
+1250 done, strict 47.8%, 720s
+1275 done, strict 47.8%, 735s
+strict success      47.7% [44.3%, 50.9%]  n=1280   mean reward 0.483
+  ripple0           90.6% [85.9%, 94.9%]  n=256
+  ripple1           45.8% [40.0%, 51.3%]  n=448
+  ripple2+          14.8% [10.2%, 19.9%]  n=256
+  escalate          42.2% [35.6%, 49.1%]  n=320
+  structured        48.8% [43.4%, 53.9%]  n=640
+  written           46.6% [41.6%, 51.3%]  n=640
+mixed_tasks            58.8%
+premature_escalation   21.4%
+read_all_four          99.9%
+malformed              4.2%
+no_submission          0.1%
+needed_last_call       61.4%
+truncated              0.1%
+turns 2.6, tokens out 7222, tokens in 8555 per attempt
+reasons {'minimum repair': 475, 'escalated although a repair exists': 205, 'breaks 1 rule(s)': 173, 'working exception': 135, 'this exception does not help': 83, 'breaks 2 rule(s)': 73, 'malformed': 54, 'valid': 27}
+go/no-go: GO 
+wrote runs\paid\final\trained
+overall                             15.2% ->  47.7%   +32.5 points [+28.1, +37.0]
+familiar domains                    15.5% ->  48.6%   +33.1 points [+26.6, +39.5]
+new domains                         14.8% ->  46.7%   +31.9 points [+25.9, +38.0]
+  ripple0                             42.2% ->  90.6%   +48.4 points [+37.9, +59.0]
+  ripple1                              8.7% ->  45.8%   +37.1 points [+30.1, +43.8]
+  ripple2+                             1.6% ->  14.8%   +13.3 points [+7.8, +19.1]
+  escalate                            13.4% ->  42.2%   +28.7 points [+23.8, +34.7]
+  structured                          16.1% ->  48.8%   +32.7 points [+26.5, +38.4]
+  written                             14.2% ->  46.6%   +32.3 points [+26.8, +37.9]
+  eval-booking-gap-apart-skill        20.0% ->  41.2%   +21.2 points
+  eval-booking-rest-apart-skill       13.8% ->  53.8%   +40.0 points
+  eval-booking-rest-out2              16.2% ->  38.8%   +22.5 points
+  eval-booking-rotate-apart-out1      18.8% ->  43.8%   +25.0 points
+  eval-delivery-rotate-apart-out1      5.0% ->  38.8%   +33.8 points
+  eval-delivery-rotate-apart-skill     6.2% ->  52.5%   +46.2 points
+  eval-field-rest-apart-skill         31.2% ->  50.0%   +18.8 points
+  eval-field-rest-out2                 5.0% ->  45.0%   +40.0 points
+  eval-line-gap-apart-out2            17.5% ->  36.2%   +18.8 points
+  eval-line-rest-out2                 23.8% ->  56.2%   +32.5 points
+  eval-staff-gap-apart-skill          13.8% ->  56.2%   +42.5 points
+  eval-staff-rotate-apart-out1        21.2% ->  53.8%   +32.5 points
+  eval-supply-rest-apart-skill        17.5% ->  56.2%   +38.8 points
+  eval-supply-rest-out2               13.8% ->  40.0%   +26.2 points
+  eval-supply-rotate-apart-out1        2.5% ->  47.5%   +45.0 points
+  eval-supply-rotate-apart-skill      16.2% ->  52.5%   +36.3 points
+strict reading (interval starts above +5 points): met
+loose reading (gain above 5 points, interval above 0): met

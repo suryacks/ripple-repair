@@ -1,0 +1,72 @@
+Tinker | 320 tasks x 4 tries, 1280 to run
+C:\Base\Projects\idle-factory\ripple\rollout.py:264: FutureWarning: Using the future as the SamplingClient is deprecated; call .result() on it, or await it, to get the SamplingClient first
+  res = self.client.sample(
+25 done, strict 8.0%, 5s
+50 done, strict 14.0%, 10s
+75 done, strict 21.3%, 20s
+100 done, strict 27.0%, 31s
+125 done, strict 28.8%, 39s
+150 done, strict 28.0%, 49s
+175 done, strict 27.4%, 61s
+200 done, strict 29.0%, 66s
+225 done, strict 28.4%, 71s
+250 done, strict 30.0%, 81s
+275 done, strict 29.5%, 87s
+300 done, strict 29.0%, 94s
+325 done, strict 28.3%, 101s
+350 done, strict 27.7%, 108s
+375 done, strict 28.0%, 116s
+400 done, strict 28.7%, 126s
+425 done, strict 29.2%, 130s
+450 done, strict 28.9%, 135s
+475 done, strict 28.0%, 140s
+500 done, strict 27.8%, 150s
+525 done, strict 28.6%, 155s
+550 done, strict 29.3%, 159s
+575 done, strict 30.3%, 169s
+600 done, strict 30.3%, 179s
+625 done, strict 31.0%, 190s
+650 done, strict 31.2%, 199s
+675 done, strict 31.1%, 208s
+700 done, strict 31.0%, 215s
+725 done, strict 31.0%, 227s
+750 done, strict 31.1%, 234s
+775 done, strict 31.0%, 241s
+800 done, strict 30.8%, 249s
+825 done, strict 30.9%, 259s
+850 done, strict 30.7%, 267s
+875 done, strict 30.7%, 276s
+900 done, strict 31.2%, 288s
+925 done, strict 31.1%, 299s
+950 done, strict 31.2%, 306s
+975 done, strict 31.5%, 311s
+1000 done, strict 31.1%, 320s
+1025 done, strict 31.2%, 328s
+1050 done, strict 31.1%, 336s
+1075 done, strict 31.1%, 344s
+1100 done, strict 30.6%, 351s
+1125 done, strict 30.6%, 358s
+1150 done, strict 30.6%, 368s
+1175 done, strict 30.6%, 377s
+1200 done, strict 30.6%, 388s
+1225 done, strict 30.7%, 399s
+1250 done, strict 31.4%, 416s
+1275 done, strict 31.6%, 454s
+strict success      31.6% [26.6%, 36.6%]  n=1280   mean reward 0.332
+  ripple0           51.6% [42.2%, 61.3%]  n=256
+  ripple1           32.1% [26.6%, 37.9%]  n=448
+  ripple2+          12.5% [7.8%, 17.6%]  n=256
+  escalate          30.3% [22.8%, 38.8%]  n=320
+  structured        32.7% [25.9%, 40.3%]  n=640
+  written           30.6% [24.8%, 36.5%]  n=640
+mixed_tasks            58.8%
+premature_escalation   10.2%
+read_all_four          99.9%
+malformed              2.0%
+no_submission          0.1%
+needed_last_call       9.1%
+truncated              0.0%
+turns 2.1, tokens out 2573, tokens in 3585 per attempt
+reasons {'minimum repair': 308, 'breaks 2 rule(s)': 213, 'breaks 1 rule(s)': 195, 'breaks 3 rule(s)': 168, 'escalated although a repair exists': 98, 'working exception': 97, 'valid': 65, 'breaks 4 rule(s)': 47}
+go/no-go: GO 
+wrote runs\paid\final\big35b

@@ -1,0 +1,4 @@
+technician | day | reason | status
+Lena | Monday | day off | in force
+Ivo | Tuesday | day off | in force
+Selma | Tuesday | day off | in force

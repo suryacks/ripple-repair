@@ -1,0 +1,16 @@
+{
+ "backend": "ollama",
+ "tasks": "data/tune.jsonl",
+ "tries": 4,
+ "limit": null,
+ "version": "assigned",
+ "think": false,
+ "max_tokens": 4096,
+ "workers": 4,
+ "model": "Qwen/Qwen3.5-4B",
+ "checkpoint": null,
+ "out": "runs/tune-4k",
+ "live": false,
+ "max_usd": null,
+ "label": "LOCAL TRIAL - 4-bit model, not the Tinker baseline"
+}

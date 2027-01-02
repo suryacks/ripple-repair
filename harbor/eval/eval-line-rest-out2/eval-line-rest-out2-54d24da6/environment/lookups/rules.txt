@@ -1,0 +1,7 @@
+1. After a long run, no machine may work on the next day unless it is another long run.
+2. Run limit for Rotor this week: 2.
+3. Lynx can do at most 1 run(s) this week.
+4. To save tool wear, keep Gamma to 1 run(s) at most this week.
+5. Run limit for Echo this week: 2.
+6. Jet can do at most 2 run(s) this week.
+7. Approved by the manager: Jet's maintenance on Wednesday does not apply this week.

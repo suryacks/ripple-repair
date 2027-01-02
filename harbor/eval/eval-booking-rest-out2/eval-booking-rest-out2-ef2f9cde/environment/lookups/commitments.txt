@@ -1,0 +1,2 @@
+instrument | reservation: must take | status
+Prism | Wednesday daytime | in force

@@ -1,0 +1,11 @@
+After a frozen order, no supplier may work on the next week unless it is another frozen order.
+
+supplier | max orders this month | status
+Pine | 1 | in force
+Koa | 1 | in force
+Larch | 1 | in force
+Rowan | 2 | waived
+Fir | 2 | in force
+Hazel | 2 | in force
+
+Approved exception: Rowan's order limit does not apply this month.

@@ -1,0 +1,50 @@
+{
+ "step": 60,
+ "resume": "tinker://532a4379-a217-5135-ad5d-e7257bf3bdf4:train:0/weights/step060",
+ "checkpoints": [
+  {
+   "step": 50,
+   "dev": 0.56,
+   "state": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/weights/step050",
+   "sampler": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/sampler_weights/step050",
+   "dev_source": "runs/paid/main (step 50 of the main run)"
+  },
+  {
+   "step": 55,
+   "dev": 0.52,
+   "state": "tinker://532a4379-a217-5135-ad5d-e7257bf3bdf4:train:0/weights/step055",
+   "sampler": "tinker://532a4379-a217-5135-ad5d-e7257bf3bdf4:train:0/sampler_weights/step055"
+  },
+  {
+   "step": 60,
+   "dev": 0.51,
+   "state": "tinker://532a4379-a217-5135-ad5d-e7257bf3bdf4:train:0/weights/step060",
+   "sampler": "tinker://532a4379-a217-5135-ad5d-e7257bf3bdf4:train:0/sampler_weights/step060"
+  }
+ ],
+ "config": {
+  "backend": "tinker",
+  "model": "Qwen/Qwen3.5-4B",
+  "train": "data/train.jsonl",
+  "dev": "data/dev.jsonl",
+  "steps": 75,
+  "groups": 16,
+  "max_groups": 24,
+  "group": 8,
+  "lr": 4e-05,
+  "rank": 32,
+  "max_tokens": 8192,
+  "think": false,
+  "seed": 1,
+  "escalate_penalty": 0.25
+ },
+ "note": "Started Dec 28 from step 50 of runs/paid/main; replays steps 51-65 with --escalate-penalty 0.25.",
+ "stopped": "no dev gain over 56.0% in the last 2 checkpoints",
+ "best": {
+  "step": 50,
+  "dev": 0.56,
+  "state": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/weights/step050",
+  "sampler": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/sampler_weights/step050",
+  "dev_source": "runs/paid/main (step 50 of the main run)"
+ }
+}

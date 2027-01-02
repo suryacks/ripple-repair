@@ -1,0 +1,7 @@
+technician | can take harbor visits | visits now
+Dana | yes | Tuesday harbor
+Petra | no | Monday south, Wednesday north
+Lena | no | Tuesday south, Wednesday harbor
+Uma | no | Tuesday north
+Ivo | no | Monday north, Wednesday south
+Selma | yes | Monday harbor

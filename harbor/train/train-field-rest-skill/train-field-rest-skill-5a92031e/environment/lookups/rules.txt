@@ -1,0 +1,8 @@
+1. After a harbor visit, no technician may work on the next day unless it is another harbor visit.
+2. Bea can make at most 1 visit(s) this week.
+3. Tomas can make at most 2 visit(s) this week.
+4. Give Goran no more than 2 visit(s) this week.
+5. Cyrus can make at most 1 visit(s) this week.
+6. Give Lena no more than 2 visit(s) this week.
+7. Visit limit for Oscar this week: 1.
+8. Approved by the manager: Bea's visit cap does not apply this week.

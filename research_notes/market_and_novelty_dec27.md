@@ -1,0 +1,63 @@
+# Market and novelty recheck, 2026-12-27
+
+All links accessed 2026-12-27 by web search; figures taken from search snippets/abstracts unless marked "fetched". "Mill" = high-volume market-report publisher (MarketsandMarkets, Mordor, Grand View, Fortune BI, GII/TBRC, GMI, P&S, Custom Market Insights, LP/QYR-style resellers on marketresearch.com): methodology opaque, use only as order-of-magnitude, cite as such. Estimates disagree by 2x because scope differs (software vs software+services).
+
+## 1. Market
+
+### Market size
+| Segment | Figure | Source (quality) | Date |
+|---|---|---|---|
+| Field service mgmt software (global) | $5.9B 2025 -> $11.3B 2031, ~12% CAGR; N. America 37% of spend | Verdantix, analyst firm (best source here) https://www.verdantix.com/insights/report/market-size-and-forecast--field-service-management-software-2025-2031-global | report "2025-2031"; exact pub. date not confirmed |
+| FSM software (US only) | $2.8B 2025, +8.4% y/y | IBISWorld (reputable industry research) https://img.ibisworld.com/united-states/market-size/field-service-management-software/5393 | 2025 |
+| FSM (global, incl. services) | $5.10B 2025 -> $9.17B 2030, 12.5% CAGR | MarketsandMarkets (mill) https://www.marketsandmarkets.com/Market-Reports/field-service-management-market-209977425.html | 2025 |
+| FSM (global) | $6.1B 2025 -> $13.8B 2033, 11.0% CAGR | Grand View Research (mill) https://grandviewresearch.com/industry-analysis/field-service-management-market | 2025 |
+| Workforce mgmt (broad) | $9.57B 2025, 10.4% CAGR to 2030 | MarketsandMarkets (mill) https://www.marketsandmarkets.com/Market-Reports/workforce-management-market-27548173.html | 2025 |
+| WFM software | ~$9.36B 2025, 4.3% CAGR 2026-31 | Mordor Intelligence (mill) https://www.mordorintelligence.com/industry-reports/workforce-management-software-market-industry | 2025/26 |
+| WFM software | $5.41B 2025 -> $9.95B 2032, 9.1% CAGR | Global Info Research via GII (mill) https://giiresearch.com/report/ires1599644-workforce-management-software-market-by-software.html | 2025 |
+| APS software | $1.33B 2025 -> $2.02B 2029, 11.1% CAGR | The Business Research Co. (mill) https://www.marketresearch.com/Business-Research-Company-v4006/Advanced-Planning-Scheduling-Software-Global-43961546 | 2026 edition |
+| APS software | $922M 2025 -> $1.746B 2032, 9.7% CAGR | Global Info Research (mill) https://www.marketresearch.com/GlobalInfoResearch-v4117/Global-Advanced-Planning-Scheduling-APS-43547360 | 2025 |
+| APS software | ~$0.95B base -> $2.60B 2034, 10.3% CAGR | Custom Market Insights press release (mill) https://www.globenewswire.com/news-release/2025/08/11/3131179/0/en/ | 2025-08-11 |
+| Route optimization software | $8.51B 2023 -> $21.46B 2030, 14.4% CAGR | Grand View Research (mill) https://www.grandviewresearch.com/press-release/global-route-optimization-software-market | 2024 |
+| Route optimization software | ~$5.77B 2024 -> ~$13.36B 2030, 15% CAGR; food/grocery delivery largest vertical | P&S Intelligence (mill) https://www.psmarketresearch.com/market-analysis/route-optimization-software-market | 2024/25 |
+| Route optimization & planning | $8.02B 2025 -> $22.33B 2035, 10.4% CAGR | Global Market Insights (mill) https://www.gminsights.com/industry-analysis/route-optimization-and-planning-software-market | 2025/26 |
+
+No Gartner/IDC public size figure for WFM or APS was found in this search (Gartner numbers are paywalled). Safe report wording: "WFM ~$5-10B, FSM ~$5-6B (Verdantix $5.9B), route planning ~$6-8B, APS ~$1B in 2025, all growing ~10-15%/yr; combined roughly $17-25B" with mill caveat.
+
+### Disruption is frequent and costly
+- US absence rate, full-time wage/salary workers: 3.2% absent in an average week in 2025 (2.2 pts illness/injury, 1.0 other); lost worktime 1.7% of hours; healthcare support 4.1%. BLS CPS Table 47 (primary), 2025 annual averages: https://www.bls.gov/cps/cpsaat47.htm ; 2023: 3.1% https://www.bls.gov/cps/data/aa2024/cpsaat47.htm . Implication: on a roster of 30 full-timers, about one absence per week on average.
+- Cost of absence: Gallup put chronic-condition-related absenteeism at $84B/yr (2012 data), using $341/day employer cost of an absence; earlier $153B (2011 data, broader lost productivity). Dated and self-reported. https://news.gallup.com/poll/150026/unhealthy-workers-absenteeism-costs-153-billion.aspx ; https://news.gallup.com/poll/162344/poor-health-tied-big-losses-job-types.aspx
+- Machine downtime: Siemens "True Cost of Downtime 2024": unplanned downtime costs the Fortune Global 500 ~$1.4T/yr (~11% of revenue); automotive line idle ~$2.3M/hour; heavy-industry cost/hour 4x 2019. Vendor-authored (Siemens sells predictive maintenance), survey-based; widely cited. https://assets.new.siemens.com/siemens/assets/api/uuid:1b43afb5-2d07-47f7-9eb7-893fe7d0bc59/TCOD-2024_original.pdf (2024). 2022 edition: ~$1.5T https://assets.new.siemens.com/siemens/assets/api/uuid:3d606495-dbe0-43e4-80b1-d04e27ada920/dics-b10153-00-7600truecostofdowntime2022-144.pdf
+- Field service repeat visits: average first-time fix ~75%, best-in-class 89% (Aberdeen, 2013-era), i.e. ~1 in 4 jobs needs a return visit to be scheduled; FTFR <70% linked to worse retention/SLA. Aberdeen PDF: https://www.asentria.com/wordpress/wp-content/uploads/2019/09/aberdeen-group-report-repairing-field-efficiency.pdf ; IBM summary: https://ibm.com/think/topics/first-time-fix-rate . Old data; no sourced per-reschedule dollar cost found.
+- Gap: no credible primary figure found for "cost of a reschedule" or dispatcher time spent rescheduling. Vendor claims (e.g., Workday "90% less time managing schedule changes", below) are marketing.
+
+### Vendors adding LLM/AI agents to (re)scheduling, 2025-2026
+- Salesforce Agentforce for Field Service (announced 2025-04-15): https://www.salesforce.com/news/stories/agentforce-for-field-service-announcement/ . Later "Scheduling Agent": dispatcher-triggered rebooking on no-show/cancellation, reschedules a technician's whole day if they go unavailable, fills gaps from a waitlist; explicitly uses deterministic Agent Script on top of the existing optimizer "so it's not relying on an LLM to guess" https://www.salesforce.com/blog/field-scheduling-agent/ (date not confirmed; framed as Dreamforce).
+- Microsoft Dynamics 365 Field Service, Scheduling Operations Agent (2024 wave 2 release plan, preview): dispatcher asks Copilot to re-optimize an affected technician's day, reviews and applies; billed via Copilot Studio capacity. https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave2/service/dynamics365-field-service/optimize-schedules-scheduling-operations-agent ; https://learn.microsoft.com/en-us/dynamics365/field-service/soa-overview
+- Workday Workforce Management Agent: handles schedule changes and shift swaps, escalates to manager for approval only when needed. https://www.workday.com/en-us/ai-agents/hr/workforce-management.html (undated product page)
+- UKG: Frontline Assist does shift swaps with explicit user request (transparency card) https://www.ukg.com/products/ai-transparency-cards/frontline-assist ; "agentic orchestration" for frontline execution, press release 2026-06-08 https://www.businesswire.com/news/home/20260608440470/en/
+- Kinaxis Maestro Agents (2025-10-17): agents that weigh supplier capacity, inventory, production schedules, customer priorities; "plan with you, not for you". https://www.businesswire.com/news/home/20251017746583/en/ ; ISG analyst view https://research.isg-one.com/analyst-perspectives/kinaxis-demonstrates-accessible-ai-enabled-supply-chains
+- Blue Yonder: new AI agents and Cognitive Production Planning & Scheduling https://www.sdcexec.com/software-technology/ai-ar/news/22967261/blue-yonder-blue-yonder-launches-new-cognitive-solutions (date not confirmed).
+- Pattern worth citing: vendors wrap LLM agents around existing solvers and keep humans approving; none publicly claims a trained model that minimizes changes or names the rule to waive. That is the gap the project fills (small, auditable, exactly graded).
+
+## 2. Novelty recheck (searches: arXiv, general web, GitHub, HF, Prime Intellect hub, Harbor hub)
+
+Closest matches found:
+| Work | What it does | Difference from this project |
+|---|---|---|
+| PEARL / CalConflictBench, arXiv 2601.11957 (v1 2026-01-17; ACL 2026 long) https://arxiv.org/abs/2601.11957 | RL (round-wise rewards + preference memory) for calendar conflicts: attend/postpone/decline | Personal calendar, preference inference; no minimal-change repair of multi-resource ops plans, no "rule to waive", no solver-proved optimum |
+| DScheLLM, arXiv 2601.09100 (2026-01-14) https://arxiv.org/abs/2601.09100 (fetched) | LoRA SFT of OpenPangu-7B on OR-solver schedules for dynamic job shop (processing-time changes, machine outages, insertions) | SFT only, no RL; no stated minimal-deviation objective; single domain; no infeasibility/waiver output |
+| CAP-GRPO (anonymous repo) https://github.com/reviewer-blind-code/cap-grpo | GRPO for job-shop scheduling with constraint-aware checker audited vs CP-SAT, coverage gate vs reward hacking | Closest on method (GRPO + CP-SAT-verified reward), but from-scratch makespan scheduling, not repair-with-fewest-changes; no infeasibility; unverified, anonymous |
+| PRepair / EA-GRPO, arXiv 2604.05963 (ACL 2026) https://arxiv.org/pdf/2604.05963 | GRPO with edit-aware reward for minimal code fixes; shows GRPO over-edits | Same "minimal edit" reward idea, but code, not plans; useful related-work citation |
+| ALAS, arXiv 2505.12501 (2025-05-18) https://arxiv.org/abs/2505.12501 (fetched) | Multi-LLM agent framework, local compensation after disruptions on job-shop benchmarks | No training/RL; no minimal-change objective defined |
+| ORLoopBench, arXiv 2601.21008 https://arxiv.org/pdf/2601.21008 ; OptiChat, arXiv 2501.08406 https://arxiv.org/abs/2501.08406 ; ORPilot, arXiv 2605.02728 https://arxiv.org/pdf/2605.02728 ; routing infeasibility diagnosis, arXiv 2508.03406 https://arxiv.org/pdf/2508.03406 | LLMs reading IIS / suggesting relaxations for infeasible LP/MILP models | Evaluation/agent tooling on solver models, not RL training; diagnose the model, not "which single business rule to waive" in a plan from messy notes |
+| ConstraintBench, arXiv 2602.22465 https://arxiv.org/pdf/2602.22465 | LLMs solve constrained optimization directly, Gurobi-verified; best 65% feasible, <=30.5% feasible+optimal | Benchmark only; no repair/minimal-change; supports "exact grading is hard for LLMs" |
+| REALM-Bench, arXiv 2502.18836 https://arxiv.org/abs/2502.18836 | Multi-agent planning/scheduling benchmark incl. machine-breakdown rescheduling | Benchmark, no RL training |
+| Planning with Minimal Disruption, arXiv 2508.15358 (J.P. Morgan, 2025-08-21) https://arxiv.org/abs/2508.15358 | Classical planning, bi-objective cost + disruption | No LLM |
+| Nurse rerostering (KU Leuven) https://lirias.kuleuven.be/server/api/core/bitstreams/76a7f692-8287-4a5e-90a8-0eaa186ec70e/content ; DRL schedule repair under breakdowns (ScienceDirect 2025) https://www.sciencedirect.com/science/article/abs/pii/S0360835225004024 ; RLEA VRP, arXiv 2609.00859 https://arxiv.org/abs/2609.00859 | OR/DRL minimal-change rerostering; DRL repair; RL planner with small Qwen encoder | Not LLM post-training on text plans; useful to define "fewest changes" objective lineage |
+| Known: UnsolvableRL (arXiv 2512.01661), SCHEDBench, LineageRL | (already in notes; not re-verified here) | — |
+
+Hubs: Prime Intellect Environments Hub (2,500+ envs) showed no scheduling/rostering/repair env in search results https://huggingface.co/blog/anakin87/environments-hub (hub itself not browsable without sign-in; not checked directly). Harbor Hub public page listed only terminal-bench (66 tasks), nothing scheduling-related seen https://hub.harborframework.com/ (fetched, page truncated). No HF dataset for LLM plan repair found; nearest is a Mendeley wafer-fab LLM rescheduling dataset (listing dated Nov 2026, unverified) https://data.mendeley.com/datasets/z26spf23z4/1 .
+
+Limits of this search: snippet-level reading for most items; Google Scholar not queried directly; Prime Intellect hub not browsed; papers posted in the last few weeks may be missed.
+
+Verdict: no equivalent found in this search. Closest: CAP-GRPO (GRPO + CP-SAT-checked scheduling, but no repair or infeasibility) and DScheLLM (dynamic rescheduling, but SFT only); PEARL remains the closest RL-on-schedule-conflict paper. No found work combines RL post-training, minimal-change repair across several ops domains, a waive-one-rule answer for infeasible cases, messy/superseded written rules, and solver-proved exact grading.

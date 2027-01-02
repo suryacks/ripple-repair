@@ -1,0 +1,10 @@
+person | day | reason | status
+Jonas | Tuesday | day off | in force
+Jonas | Thursday | day off | in force
+Dev | Monday | day off | in force
+Dev | Wednesday | day off | in force
+Caro | Wednesday | day off | in force
+Caro | Thursday | day off | in force
+Hugo | Monday | day off | in force
+Hugo | Tuesday | day off | in force
+Kira | Monday | sick | in force

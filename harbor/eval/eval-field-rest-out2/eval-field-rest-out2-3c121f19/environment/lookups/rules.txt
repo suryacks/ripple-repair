@@ -1,0 +1,9 @@
+1. After a harbor visit, no technician may work on the next day unless it is another harbor visit.
+2. Give Hana no more than 1 visit(s) this week.
+3. Ivo can make at most 2 visit(s) this week.
+4. Give Dana no more than 2 visit(s) this week.
+5. Give Lena no more than 1 visit(s) this week.
+6. Correction for Hana: the visit limit this week is 2, not 1.
+7. Give Oscar no more than 1 visit(s) this week.
+8. Visit limit for Abel this week: 1.
+9. Approved by the manager: Lena's visit cap does not apply this week.

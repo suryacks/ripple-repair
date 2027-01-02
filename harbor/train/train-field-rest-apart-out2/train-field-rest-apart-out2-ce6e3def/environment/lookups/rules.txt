@@ -1,0 +1,10 @@
+1. After a harbor visit, no technician may work on the next day unless it is another harbor visit.
+2. Nadia and Ivo may never work on the same day.
+3. Give Milo no more than 2 visit(s) this week.
+4. Give Uma no more than 1 visit(s) this week.
+5. Nadia can make at most 1 visit(s) this week.
+6. Dana can make at most 2 visit(s) this week.
+7. Give Rafi no more than 1 visit(s) this week.
+8. Visit limit for Ivo this week: 1.
+9. Correction for Ivo: the visit limit this week is 2, not 1.
+10. Approved by the manager: Milo's customer request for the Monday harbor visit does not apply this week.

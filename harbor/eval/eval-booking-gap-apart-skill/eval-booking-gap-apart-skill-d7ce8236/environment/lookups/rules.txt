@@ -1,0 +1,8 @@
+1. No instrument may work on two days in a row.
+2. Lumen and Halo may never work on the same day.
+3. Indigo can take at most 2 session(s) this week.
+4. Lamp hours allow Lumen no more than 2 session(s) this week.
+5. Session limit for Kestrel this week: 2.
+6. Halo can take at most 2 session(s) this week.
+7. Lamp hours allow Ember no more than 1 session(s) this week.
+8. Approved by the manager: Lumen's service day on Tuesday does not apply this week.

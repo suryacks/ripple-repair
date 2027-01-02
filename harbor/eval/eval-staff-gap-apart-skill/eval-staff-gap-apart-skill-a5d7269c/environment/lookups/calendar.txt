@@ -1,0 +1,4 @@
+1. Tuesday: Ben has the day off.
+2. Monday: Caro has the day off.
+3. Wednesday: Leo has the day off.
+4. Caro's day off has moved from Monday to Tuesday. The old date no longer applies.

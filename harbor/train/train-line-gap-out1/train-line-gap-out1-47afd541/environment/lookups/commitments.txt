@@ -1,0 +1,2 @@
+machine | fixed run: must take | status
+Lynx | Thursday short | waived

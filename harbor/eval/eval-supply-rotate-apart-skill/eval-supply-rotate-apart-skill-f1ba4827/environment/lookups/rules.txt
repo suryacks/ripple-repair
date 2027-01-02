@@ -1,0 +1,10 @@
+1. No supplier may do the same type of order on two weeks in a row.
+2. Spruce and Juniper may never work in the same week.
+3. Our credit line allows Juniper no more than 2 order(s) this month.
+4. Spruce accepts at most 2 order(s) this month.
+5. Order limit for Pine this month: 1.
+6. Order limit for Cedar this month: 2.
+7. Our credit line allows Koa no more than 2 order(s) this month.
+8. Correction for Pine: the order limit this month is 2, not 1.
+9. Dogwood accepts at most 1 order(s) this month.
+10. Approved by the manager: Juniper's contract for the Week 3 dry order does not apply this month.

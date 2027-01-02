@@ -1,0 +1,7 @@
+1. No person may do the same type of shift on two days in a row.
+2. Please keep Caro to 2 shift(s) at most this week.
+3. Quinn can work at most 1 shift(s) this week.
+4. Please keep Kira to 2 shift(s) at most this week.
+5. Ana can work at most 2 shift(s) this week.
+6. Iris's shift limit for the week is 2.
+7. Approved by the manager: Quinn's shift cap does not apply this week.

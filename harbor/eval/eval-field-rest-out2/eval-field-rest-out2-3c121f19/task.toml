@@ -1,0 +1,19 @@
+schema_version = "1.4"
+artifacts = ["/app/answer.json"]
+
+[task]
+name = "ripple-repair/eval-field-rest-out2-3c121f19"
+description = "Repair a schedule after something goes wrong, or name the one rule to waive"
+keywords = ["planning", "scheduling", "eval-field-rest-out2", "written"]
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 512
+
+[verifier]
+timeout_sec = 60.0
+environment_mode = "separate"

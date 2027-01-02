@@ -1,0 +1,105 @@
+{
+ "tasks": 50,
+ "counts": {
+  "ripple0": 10,
+  "ripple1": 18,
+  "ripple2+": 10,
+  "escalate": 12
+ },
+ "share": {
+  "ripple0": 0.2,
+  "ripple1": 0.36,
+  "ripple2+": 0.2,
+  "escalate": 0.24
+ },
+ "versions": {
+  "written": 25,
+  "structured": 25
+ },
+ "version_by_kind": {
+  "ripple0": {
+   "structured": 5,
+   "written": 5
+  },
+  "ripple1": {
+   "structured": 9,
+   "written": 9
+  },
+  "ripple2+": {
+   "written": 5,
+   "structured": 5
+  },
+  "escalate": {
+   "written": 6,
+   "structured": 6
+  }
+ },
+ "twin_kinds": {
+  "ripple1": 8,
+  "ripple0": 3,
+  "ripple2+": 1
+ },
+ "min_changes": {
+  "1": 10,
+  "2": 18,
+  "3": 8,
+  "4": 2
+ },
+ "correction_changes_answer": 1,
+ "fixes_per_escalation": {
+  "2": 6,
+  "1": 6
+ },
+ "fix_types": {
+  "off": 11,
+  "cap": 6,
+  "lock": 1
+ },
+ "first_fit_by_kind": {
+  "ripple0": 1,
+  "ripple1": 0,
+  "ripple2+": 0,
+  "escalate": 0
+ },
+ "first_fit_overall": 0.2,
+ "naive_fit_overall": 0.1,
+ "guess_on_escalations": {
+  "any rule": 0.14062742812742812,
+  "any day off": 0.16845238095238094,
+  "day off on the affected day": 0.18055555555555555,
+  "day off on or next to the affected day": 0.18055555555555555,
+  "any shift cap": 0.10833333333333334,
+  "cap of someone already at their cap": 0.1388888888888889,
+  "any commitment": 0.08333333333333333,
+  "commitment on the affected day": 0.0,
+  "commitment on or next to the affected day": 0.0,
+  "first day off listed on the affected day": 0.16666666666666666,
+  "first cap listed": 0.08333333333333333,
+  "first commitment listed": 0.08333333333333333
+ },
+ "best_guess": "day off on the affected day",
+ "best_guess_rate": 0.18055555555555555,
+ "first_fit_then_best_guess": 0.24333333333333332,
+ "by_env": {
+  "small": {
+   "tasks": 50,
+   "counts": {
+    "ripple0": 10,
+    "ripple1": 18,
+    "ripple2+": 10,
+    "escalate": 12
+   },
+   "first_fit": 0.2,
+   "set_best_guess": 0.18055555555555555
+  }
+ },
+ "uses_first_listed_person": 0.39473684210526316,
+ "sha256": "3e97550b9fd26bb0dbb766c5ecd1db5ea0756065757b1be47474f3b5e94659a8",
+ "built_with": [
+  "--n=50",
+  "--seed=1",
+  "--split=pilot",
+  "--pool=6000",
+  "--size=small"
+ ]
+}

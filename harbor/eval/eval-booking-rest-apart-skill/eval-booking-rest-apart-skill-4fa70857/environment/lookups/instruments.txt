@@ -1,0 +1,5 @@
+1. All instruments and their sessions now: Lumen: Tuesday daytime; Argus: Thursday daytime; Glacier: Tuesday overnight, Thursday overnight; Cobalt: Monday overnight, Wednesday overnight; Mirage: Monday daytime, Wednesday daytime.
+2. Every instrument can take overnight sessions unless a note says otherwise.
+3. No overnight sessions on Mirage, its remote monitoring is off.
+4. Lumen has no remote monitoring, so no overnight sessions.
+5. Glacier no longer has remote monitoring and cannot take any overnight session this week.

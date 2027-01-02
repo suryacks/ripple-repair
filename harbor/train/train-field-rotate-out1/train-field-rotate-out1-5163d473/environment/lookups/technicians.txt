@@ -1,0 +1,7 @@
+technician | can take harbor visits | visits now
+Bea | yes | Tuesday north, Wednesday south
+Lena | yes | Monday south
+Emil | yes | Monday north
+Goran | yes | Tuesday harbor, Wednesday north
+Cyrus | yes | Wednesday harbor
+Rafi | yes | Monday harbor, Tuesday south

@@ -1,0 +1,4 @@
+machine | day | reason | status
+Helix | Tuesday | maintenance | in force
+Ion | Wednesday | jammed | in force
+Ion | Thursday | jammed | in force

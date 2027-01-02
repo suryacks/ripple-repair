@@ -1,0 +1,77 @@
+{
+ "step": 70,
+ "resume": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/weights/step070",
+ "checkpoints": [
+  {
+   "step": 9,
+   "dev": 0.37,
+   "state": "tinker://b2cc2936-ff88-57db-ba41-6f93033b7983:train:0/weights/step009",
+   "sampler": "tinker://b2cc2936-ff88-57db-ba41-6f93033b7983:train:0/sampler_weights/step009",
+   "dev_source": "runs/paid/dev-step9 (ripple.evaluate, same dev set, 2 tries, 8192 tokens)"
+  },
+  {
+   "step": 10,
+   "dev": 0.35,
+   "state": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/weights/step010",
+   "sampler": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/sampler_weights/step010"
+  },
+  {
+   "step": 20,
+   "dev": 0.42,
+   "state": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/weights/step020",
+   "sampler": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/sampler_weights/step020"
+  },
+  {
+   "step": 30,
+   "dev": 0.47,
+   "state": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/weights/step030",
+   "sampler": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/sampler_weights/step030"
+  },
+  {
+   "step": 40,
+   "dev": 0.54,
+   "state": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/weights/step040",
+   "sampler": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/sampler_weights/step040"
+  },
+  {
+   "step": 50,
+   "dev": 0.56,
+   "state": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/weights/step050",
+   "sampler": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/sampler_weights/step050"
+  },
+  {
+   "step": 60,
+   "dev": 0.56,
+   "state": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/weights/step060",
+   "sampler": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/sampler_weights/step060"
+  },
+  {
+   "step": 70,
+   "dev": 0.54,
+   "state": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/weights/step070",
+   "sampler": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/sampler_weights/step070"
+  }
+ ],
+ "config": {
+  "backend": "tinker",
+  "model": "Qwen/Qwen3.5-4B",
+  "train": "data/train.jsonl",
+  "dev": "data/dev.jsonl",
+  "steps": 75,
+  "groups": 16,
+  "max_groups": 24,
+  "group": 8,
+  "lr": 4e-05,
+  "rank": 32,
+  "max_tokens": 8192,
+  "think": false,
+  "seed": 1
+ },
+ "stopped": "no dev gain over 56.0% in the last 2 checkpoints",
+ "best": {
+  "step": 50,
+  "dev": 0.56,
+  "state": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/weights/step050",
+  "sampler": "tinker://ba4d26fc-461c-5daf-ae87-8c8c9518002c:train:0/sampler_weights/step050"
+ }
+}

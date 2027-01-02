@@ -1,0 +1,8 @@
+1. No machine may do the same type of run on two days in a row.
+2. Nova and Lynx may never work on the same day.
+3. Jet can do at most 2 run(s) this week.
+4. Run limit for Magnet this week: 2.
+5. Run limit for Delta this week: 1.
+6. Run limit for Nova this week: 2.
+7. Lynx can do at most 2 run(s) this week.
+8. Approved by the manager: Jet's maintenance on Monday does not apply this week.
